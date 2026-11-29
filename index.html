@@ -3,39 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thales Hajes · Gestor de Projetos e Palestrante</title>
-  <meta name="description" content="Thales Hajes: gestor de projetos, palestrante TED-Ed e cofundador da ScorpionBits. Seis estudos de caso em planejamento, equipes, educação, inovação, hackathon e portfólio de projetos.">
+  <!--
+    TRADUÇÃO: o texto em português fica no conteúdo de cada elemento e a versão
+    em inglês fica no atributo data-en ao lado (data-en-alt, data-en-aria-label,
+    data-en-caption e data-en-content para atributos). Ao mudar um texto, mude os dois.
+  -->
+  <title data-en="Thales Hajes · Project Management · Technology · Education">Thales Hajes · Gestão de Projetos · Tecnologia · Educação</title>
+  <meta name="description" content="Thales Hajes: gestão de projetos, tecnologia e educação. Cofundador da ScorpionBits, palestrante TED-Ed, instrutor e estudante de Análise e Desenvolvimento de Sistemas no IFSP. Seis estudos de caso, trajetória e currículos." data-en-content="Thales Hajes: project management, technology and education. Co-founder of ScorpionBits, TED-Ed speaker, instructor and Systems Analysis and Development student at IFSP. Six case studies, career path and résumés.">
   <meta name="theme-color" content="#0e0d0c">
-  <meta property="og:title" content="Thales Hajes · Gestor de Projetos e Palestrante">
-  <meta property="og:description" content="Eu faço projetos saírem do papel. Estudos de caso, palestras e bastidores.">
+  <link rel="canonical" href="https://thalesmiguelhajes.github.io/New-Portif/">
+  <link rel="alternate" hreflang="pt-BR" href="https://thalesmiguelhajes.github.io/New-Portif/">
+  <link rel="alternate" hreflang="en" href="https://thalesmiguelhajes.github.io/New-Portif/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://thalesmiguelhajes.github.io/New-Portif/">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thalesmiguelhajes.github.io/New-Portif/">
+  <meta property="og:site_name" content="Thales Hajes">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Thales Hajes · Gestão de Projetos · Tecnologia · Educação" data-en-content="Thales Hajes · Project Management · Technology · Education">
+  <meta property="og:description" content="Eu faço projetos saírem do papel. Estudos de caso, palestras, trajetória e currículos." data-en-content="I get projects off the ground. Case studies, talks, career path and résumés.">
   <meta property="og:image" content="https://thalesmiguelhajes.github.io/New-Portif/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Thales Hajes, gestão de projetos">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/thales-avatar.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/img/thales-recorte.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=8">
+  <link rel="stylesheet" href="assets/style.css?v=9">
+  <script>
+    /* Aplica o idioma salvo antes da pintura, para evitar o "piscar" em português. */
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        var l = q === 'en' || q === 'pt' ? q : localStorage.getItem('lang');
+        if (l === 'en') {
+          document.documentElement.classList.add('lang-en-pending');
+          setTimeout(function () { document.documentElement.classList.remove('lang-en-pending'); }, 1500);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Thales Miguel Hajes",
+    "alternateName": "Thales Hajes",
+    "url": "https://thalesmiguelhajes.github.io/New-Portif/",
+    "image": "https://thalesmiguelhajes.github.io/New-Portif/assets/img/thales-recorte.webp",
+    "jobTitle": "Gestor de Projetos",
+    "email": "mailto:hajesthales@gmail.com",
+    "telephone": "+55-16-99600-4393",
+    "address": { "@type": "PostalAddress", "addressLocality": "Araraquara", "addressRegion": "SP", "addressCountry": "BR" },
+    "worksFor": { "@type": "Organization", "name": "ScorpionBits", "url": "https://scorpionbits.com" },
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Instituto Federal de São Paulo (IFSP), Campus Araraquara" },
+    "knowsLanguage": ["pt-BR", "en"],
+    "knowsAbout": ["Gestão de projetos", "EAP / WBS", "Kanban", "Scrum", "KPIs", "Desenvolvimento de jogos", "Godot", "Educação em tecnologia"],
+    "sameAs": ["https://www.linkedin.com/in/thalesmiguelhajes/", "https://github.com/ThalesMiguelHajes"]
+  }
+  </script>
 </head>
 <body>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <a class="skip" href="#conteudo" data-en="Skip to content">Pular para o conteúdo</a>
   <div class="grain" aria-hidden="true"></div>
 
   <!-- ================= TOPO ================= -->
   <header class="topbar">
     <div class="wrap topbar__inner">
-      <a class="brand" href="#topo" aria-label="Thales Hajes, início">
+      <a class="brand" href="#topo" aria-label="Thales Hajes, início" data-en-aria-label="Thales Hajes, home">
         <img src="assets/img/thales-avatar.webp" width="36" height="36" alt="">
         <span>Thales Hajes</span>
       </a>
-      <nav class="nav" aria-label="Principal">
-        <a href="#palco">Palco</a>
-        <a href="#casos">Casos</a>
-        <a href="#trajetoria">Trajetória</a>
-        <a href="#bastidores">Bastidores</a>
-        <a href="#metodo">Método</a>
+      <nav class="nav" id="menu" aria-label="Principal" data-en-aria-label="Main">
+        <a href="#casos" data-en="Case studies">Casos</a>
+        <a href="#trajetoria" data-en="Career">Trajetória</a>
+        <a href="#ensino" data-en="Teaching">Ensino</a>
+        <a href="#competencias" data-en="Skills">Competências</a>
+        <a href="#curriculos" data-en="Résumés">Currículos</a>
+        <a class="nav__contact" href="#contato" data-en="Contact">Contato</a>
       </nav>
-      <a class="btn btn--small btn--accent" href="#contato">Contato</a>
+      <div class="lang" role="group" aria-label="Idioma" data-en-aria-label="Language">
+        <button type="button" data-lang="pt" aria-pressed="true" lang="pt-BR" aria-label="Português">PT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+      </div>
+      <a class="btn btn--small btn--accent topbar__cta" href="#contato" data-en="Contact">Contato</a>
+      <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu" data-en-aria-label="Open menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
     </div>
   </header>
 
@@ -46,43 +103,55 @@
       <p class="hero__ghost" aria-hidden="true">HAJES</p>
       <div class="wrap hero__grid">
         <div class="hero__copy">
-          <p class="kicker"><span class="dot"></span> Disponível para novas vagas</p>
+          <p class="kicker"><span class="dot" aria-hidden="true"></span> <span data-en="Open to new opportunities">Disponível para novas oportunidades</span></p>
+          <p class="hero__role" data-en="Project Management · Technology · Education">Gestão de Projetos · Tecnologia · Educação</p>
           <h1 class="hero__title">
-            <span class="line">Eu faço projetos</span>
-            <span class="line"><em>saírem do papel</em><span class="accent">.</span></span>
+            <span class="line" data-en="I get projects">Eu faço projetos</span>
+            <span class="line"><em data-en="off the ground">saírem do papel</em><span class="accent">.</span></span>
           </h1>
-          <p class="hero__lead">
+          <p class="hero__lead" data-en="I'm <strong>Thales Hajes</strong>, project manager, TED-Ed speaker and co-founder of <strong>ScorpionBits</strong>, with 1 year and 4 months as a project management assistant at <strong>Harpo Tecnologia de Dados</strong>. I structure teams, turn chaos into deliverables with an owner and a deadline, and keep several fronts moving at the same time.">
             Sou <strong>Thales Hajes</strong>, gestor de projetos, palestrante TED-Ed e cofundador da
             <strong>ScorpionBits</strong>, com 1 ano e 4 meses como assistente de gestão de projetos na <strong>Harpo Tecnologia de Dados</strong>. Estruturo equipes, organizo o caos em entregas com dono e prazo
             e mantenho várias frentes andando ao mesmo tempo.
           </p>
           <div class="hero__cta">
-            <a class="btn btn--accent" href="#casos">Ver estudos de caso <span aria-hidden="true">→</span></a>
-            <a class="btn btn--line" href="#palco">Assistir às palestras</a>
+            <a class="btn btn--accent" href="#casos"><span data-en="See case studies">Ver estudos de caso</span> <span aria-hidden="true">→</span></a>
+            <a class="btn btn--line" href="#curriculos" data-en="Résumés">Currículos</a>
+            <a class="btn btn--line" href="#contato" data-en="Get in touch">Contato</a>
           </div>
+          <ul class="hero__meta">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <span data-en="Remote, or on-site in the Araraquara-SP area (on-site preferably in the afternoon)">Remoto ou presencial na região de Araraquara-SP (presencial de preferência à tarde)</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+              <a href="#palco" data-en="Watch the TED-Ed talks">Assistir às palestras TED-Ed</a>
+            </li>
+          </ul>
         </div>
 
         <div class="hero__portrait">
           <div class="halo" aria-hidden="true"></div>
-          <img src="assets/img/thales-recorte.webp" width="536" height="700" alt="Retrato de Thales Hajes de braços cruzados">
-          <div class="badge badge--a"><b>3</b><span>palestras TED-Ed</span></div>
-          <div class="badge badge--b"><b>10</b><span>projetos em paralelo</span></div>
-          <div class="badge badge--c"><b>7</b><span>núcleos estruturados</span></div>
+          <img src="assets/img/thales-recorte.webp" width="536" height="700" alt="Retrato de Thales Hajes de braços cruzados" data-en-alt="Portrait of Thales Hajes with arms crossed" fetchpriority="high" decoding="async">
+          <div class="badge badge--a"><b>3</b><span data-en="TED-Ed talks">palestras TED-Ed</span></div>
+          <div class="badge badge--b"><b>10</b><span data-en="projects in parallel">projetos em paralelo</span></div>
+          <div class="badge badge--c"><b>7</b><span data-en="teams structured">núcleos estruturados</span></div>
         </div>
       </div>
 
       <div class="marquee" aria-hidden="true">
         <div class="marquee__track">
-          <span>Gestão de projetos</span><i>✦</i><span>Palestrante TED-Ed</span><i>✦</i><span>Cofundador ScorpionBits</span><i>✦</i><span>EAP &amp; requisitos</span><i>✦</i><span>Kanban &amp; indicadores</span><i>✦</i><span>Editais de inovação</span><i>✦</i><span>Recrutamento</span><i>✦</i><span>Educação</span><i>✦</i>
-          <span>Gestão de projetos</span><i>✦</i><span>Palestrante TED-Ed</span><i>✦</i><span>Cofundador ScorpionBits</span><i>✦</i><span>EAP &amp; requisitos</span><i>✦</i><span>Kanban &amp; indicadores</span><i>✦</i><span>Editais de inovação</span><i>✦</i><span>Recrutamento</span><i>✦</i><span>Educação</span><i>✦</i>
+          <span data-en="Project management">Gestão de projetos</span><i>✦</i><span data-en="TED-Ed speaker">Palestrante TED-Ed</span><i>✦</i><span data-en="ScorpionBits co-founder">Cofundador ScorpionBits</span><i>✦</i><span data-en="WBS &amp; requirements">EAP &amp; requisitos</span><i>✦</i><span data-en="Kanban &amp; KPIs">Kanban &amp; indicadores</span><i>✦</i><span data-en="Programming instructor">Instrutor de programação</span><i>✦</i><span data-en="Innovation grants">Editais de inovação</span><i>✦</i><span data-en="Recruitment">Recrutamento</span><i>✦</i>
+          <span data-en="Project management">Gestão de projetos</span><i>✦</i><span data-en="TED-Ed speaker">Palestrante TED-Ed</span><i>✦</i><span data-en="ScorpionBits co-founder">Cofundador ScorpionBits</span><i>✦</i><span data-en="WBS &amp; requirements">EAP &amp; requisitos</span><i>✦</i><span data-en="Kanban &amp; KPIs">Kanban &amp; indicadores</span><i>✦</i><span data-en="Programming instructor">Instrutor de programação</span><i>✦</i><span data-en="Innovation grants">Editais de inovação</span><i>✦</i><span data-en="Recruitment">Recrutamento</span><i>✦</i>
         </div>
       </div>
     </section>
 
     <!-- ================= PROVA SOCIAL ================= -->
-    <section class="proof" aria-label="Onde já atuei">
+    <section class="proof" aria-label="Onde já atuei" data-en-aria-label="Where I have worked">
       <div class="wrap proof__inner">
-        <p>Já subi ao palco, ensinei ou entreguei projetos com</p>
+        <p data-en="I have been on stage, taught or delivered projects with">Já subi ao palco, ensinei ou entreguei projetos com</p>
         <ul>
           <li>SESC Araraquara</li>
           <li>IFSP Araraquara</li>
@@ -101,56 +170,56 @@
     <section class="section" id="palco">
       <div class="wrap">
         <header class="sec-head reveal">
-          <p class="eyebrow">01 · No palco</p>
-          <h2>Comunicar bem é <em>metade</em> da gestão.</h2>
-          <p class="sec-lead">Três palestras nos Clubes TED-Ed e uma palestra sobre o mercado de jogos no Brasil para um auditório cheio no IFSP. Clique para assistir aqui mesmo.</p>
+          <p class="eyebrow" data-en="01 · On stage">01 · No palco</p>
+          <h2 data-en="Communicating well is <em>half</em> of management.">Comunicar bem é <em>metade</em> da gestão.</h2>
+          <p class="sec-lead" data-en="Three talks at Clubes TED-Ed and a talk on the Brazilian game market for a packed auditorium at IFSP. Click to watch right here.">Três palestras nos Clubes TED-Ed e uma palestra sobre o mercado de jogos no Brasil para um auditório cheio no IFSP. Clique para assistir aqui mesmo.</p>
         </header>
 
         <div class="talks">
           <article class="talk talk--main reveal">
-            <button class="talk__play" type="button" data-yt="L2iTUiOkDak" aria-label="Assistir: Eterno retorno, Thales Hajes, TED-Ed">
-              <img src="assets/img/ted-eterno-retorno.webp" width="1280" height="720" alt="Thales Hajes no palco do Clubes TED-Ed diante de um slide com uma balança entre ação e razão" loading="lazy">
+            <button class="talk__play" type="button" data-yt="L2iTUiOkDak" aria-label="Assistir: Eterno retorno, Thales Hajes, TED-Ed" data-en-aria-label="Watch: Eterno retorno (Eternal return), Thales Hajes, TED-Ed">
+              <img src="assets/img/ted-eterno-retorno.webp" width="1280" height="720" alt="Thales Hajes no palco do Clubes TED-Ed diante de um slide com uma balança entre ação e razão" data-en-alt="Thales Hajes on the Clubes TED-Ed stage in front of a slide with scales between action and reason" loading="lazy" decoding="async">
               <span class="play" aria-hidden="true"></span>
             </button>
             <div class="talk__meta">
               <span class="pill">TED-Ed</span>
-              <h3>Eterno retorno</h3>
+              <h3 data-en="Eterno retorno <small>(Eternal return)</small>">Eterno retorno</h3>
               <p>Clubes TED-Ed · Colégio Chaminade</p>
             </div>
           </article>
 
           <article class="talk reveal">
-            <button class="talk__play" type="button" data-yt="tM2t94J8ByY" aria-label="Assistir: Narcisismo, Thales Hajes, TED-Ed">
-              <img src="assets/img/ted-narcisismo.webp" width="1280" height="720" alt="Thales Hajes no palco do Clubes TED-Ed com o slide Narcisismo ao fundo" loading="lazy">
+            <button class="talk__play" type="button" data-yt="tM2t94J8ByY" aria-label="Assistir: Narcisismo, Thales Hajes, TED-Ed" data-en-aria-label="Watch: Narcisismo (Narcissism), Thales Hajes, TED-Ed">
+              <img src="assets/img/ted-narcisismo.webp" width="1280" height="720" alt="Thales Hajes no palco do Clubes TED-Ed com o slide Narcisismo ao fundo" data-en-alt="Thales Hajes on the Clubes TED-Ed stage with the Narcissism slide behind him" loading="lazy" decoding="async">
               <span class="play" aria-hidden="true"></span>
             </button>
             <div class="talk__meta">
               <span class="pill">TED-Ed</span>
-              <h3>Narcisismo</h3>
+              <h3 data-en="Narcisismo <small>(Narcissism)</small>">Narcisismo</h3>
               <p>Clubes TED-Ed · Colégio Chaminade</p>
             </div>
           </article>
 
           <article class="talk reveal">
-            <button class="talk__play" type="button" data-yt="YmNaJcrurb8" aria-label="Assistir: Natureza humana, Thales Hajes, TED-Ed">
-              <img src="assets/img/ted-natureza-humana.webp" width="1280" height="720" alt="Thales Hajes no palco do Clubes TED-Ed com o slide A criação molda o filtro do nosso inconsciente" loading="lazy">
+            <button class="talk__play" type="button" data-yt="YmNaJcrurb8" aria-label="Assistir: Natureza humana, Thales Hajes, TED-Ed" data-en-aria-label="Watch: Natureza humana (Human nature), Thales Hajes, TED-Ed">
+              <img src="assets/img/ted-natureza-humana.webp" width="1280" height="720" alt="Thales Hajes no palco do Clubes TED-Ed com o slide A criação molda o filtro do nosso inconsciente" data-en-alt="Thales Hajes on the Clubes TED-Ed stage with a slide about how upbringing shapes the unconscious" loading="lazy" decoding="async">
               <span class="play" aria-hidden="true"></span>
             </button>
             <div class="talk__meta">
               <span class="pill">TED-Ed</span>
-              <h3>Natureza humana</h3>
+              <h3 data-en="Natureza humana <small>(Human nature)</small>">Natureza humana</h3>
               <p>Clubes TED-Ed · Colégio Chaminade</p>
             </div>
           </article>
 
           <article class="talk talk--photo reveal">
-            <button class="talk__play" type="button" data-full="assets/img/ifsp-palco.webp" data-caption="Palestra sobre o mercado de jogos no Brasil, auditório do IFSP Araraquara" aria-label="Ampliar foto da palestra no IFSP">
-              <img src="assets/img/ifsp-plateia.webp" width="1280" height="721" alt="Auditório do IFSP Araraquara lotado durante a palestra" loading="lazy">
+            <button class="talk__play" type="button" data-full="assets/img/ifsp-palco.webp" data-caption="Palestra sobre o mercado de jogos no Brasil, auditório do IFSP Araraquara" data-en-caption="Talk on the Brazilian game market, IFSP Araraquara auditorium" aria-label="Ampliar foto da palestra no IFSP" data-en-aria-label="Enlarge photo of the talk at IFSP">
+              <img src="assets/img/ifsp-plateia.webp" width="1280" height="721" alt="Auditório do IFSP Araraquara lotado durante a palestra" data-en-alt="IFSP Araraquara auditorium packed during the talk" loading="lazy" decoding="async">
             </button>
             <div class="talk__meta">
-              <span class="pill pill--alt">Palestra</span>
-              <h3>Mercado de jogos no Brasil</h3>
-              <p>Semana da Informática · IFSP Araraquara · out/2026</p>
+              <span class="pill pill--alt" data-en="Talk">Palestra</span>
+              <h3 data-en="The game market in Brazil">Mercado de jogos no Brasil</h3>
+              <p data-en="Semana da Informática · IFSP Araraquara · Oct 2026">Semana da Informática · IFSP Araraquara · out/2026</p>
             </div>
           </article>
         </div>
@@ -161,12 +230,12 @@
     <section class="section section--cases" id="casos">
       <div class="wrap">
         <header class="sec-head reveal">
-          <p class="eyebrow">02 · Estudos de caso</p>
-          <h2>Seis frentes, <em>seis</em> problemas diferentes.</h2>
-          <p class="sec-lead">Contexto, desafio, o que eu fiz e o que ficou de resultado.</p>
+          <p class="eyebrow" data-en="02 · Case studies">02 · Estudos de caso</p>
+          <h2 data-en="Six fronts, <em>six</em> different problems.">Seis frentes, <em>seis</em> problemas diferentes.</h2>
+          <p class="sec-lead" data-en="Context, challenge, what I did and what came out of it.">Contexto, desafio, o que eu fiz e o que ficou de resultado.</p>
         </header>
 
-        <nav class="case-index reveal" aria-label="Ir para um estudo de caso">
+        <nav class="case-index reveal" aria-label="Ir para um estudo de caso" data-en-aria-label="Jump to a case study">
           <a href="#harpo"><span>01</span>Harpo</a>
           <a href="#scorpionbits"><span>02</span>ScorpionBits</a>
           <a href="#gamelab"><span>03</span>GameLab · SESC</a>
@@ -178,197 +247,197 @@
         <!-- 01 HARPO -->
         <article class="case reveal" id="harpo">
           <header class="case__head">
-            <p class="case__num">Experiência 01 · Harpo Tecnologia de Dados</p>
-            <h3>1 ano e 4 meses mantendo a consultoria no ritmo.</h3>
-            <p class="case__summary">Assistente de Gestão de Projetos, jul/2025 a out/2026, remoto. Planejamento, agendas, KPIs e análise de desvios em projetos de consultoria e recrutamento.</p>
+            <p class="case__num" data-en="Experience 01 · Harpo Tecnologia de Dados">Experiência 01 · Harpo Tecnologia de Dados</p>
+            <h3 data-en="1 year and 4 months keeping the consultancy on pace.">1 ano e 4 meses mantendo a consultoria no ritmo.</h3>
+            <p class="case__summary" data-en="Project Management Assistant, Jul 2025 to Oct 2026, remote. Planning, schedules, KPIs and deviation analysis in consulting and recruitment projects.">Assistente de Gestão de Projetos, jul/2025 a out/2026, remoto. Planejamento, agendas, KPIs e análise de desvios em projetos de consultoria e recrutamento.</p>
           </header>
           <div class="case__media">
-            <div class="viz viz--eap" role="img" aria-label="Os quatro pilares do trabalho na Harpo: planejamento, agendas, KPIs e análise de desvios, em ciclo contínuo">
-              <p class="eap__role"><span>Assistente de Gestão de Projetos</span><span>jul/2025 a out/2026</span></p>
+            <div class="viz viz--eap" role="img" aria-label="Os quatro pilares do trabalho na Harpo: planejamento, agendas, KPIs e análise de desvios, em ciclo contínuo" data-en-aria-label="The four pillars of the work at Harpo: planning, schedules, KPIs and deviation analysis, in a continuous cycle">
+              <p class="eap__role"><span data-en="Project Management Assistant">Assistente de Gestão de Projetos</span><span data-en="Jul 2025 to Oct 2026">jul/2025 a out/2026</span></p>
               <div class="eap__root">Harpo Tecnologia de Dados</div>
               <div class="eap__row">
-                <div class="eap__node"><b>1</b> Planejamento<small>Cronogramas</small><small>EAPs</small></div>
-                <div class="eap__node"><b>2</b> Agendas<small>Fluxos de trabalho</small><small>Prioridades</small></div>
-                <div class="eap__node"><b>3</b> KPIs<small>Progresso</small><small>Padrão de entrega</small></div>
-                <div class="eap__node eap__node--hot"><b>4</b> Desvios<small>Gargalos</small><small>Causa raiz</small></div>
+                <div class="eap__node"><b>1</b> <span data-en="Planning">Planejamento</span><small data-en="Schedules">Cronogramas</small><small data-en="WBS">EAPs</small></div>
+                <div class="eap__node"><b>2</b> <span data-en="Agendas">Agendas</span><small data-en="Workflows">Fluxos de trabalho</small><small data-en="Priorities">Prioridades</small></div>
+                <div class="eap__node"><b>3</b> KPIs<small data-en="Progress">Progresso</small><small data-en="Delivery standard">Padrão de entrega</small></div>
+                <div class="eap__node eap__node--hot"><b>4</b> <span data-en="Deviations">Desvios</span><small data-en="Bottlenecks">Gargalos</small><small data-en="Root cause">Causa raiz</small></div>
               </div>
-              <p class="eap__loop">↻ monitoramento contínuo, projeto após projeto</p>
+              <p class="eap__loop" data-en="↻ continuous monitoring, project after project">↻ monitoramento contínuo, projeto após projeto</p>
             </div>
           </div>
           <div class="case__body">
             <ul class="facts">
-              <li><b>1a 4m</b><span>de atuação contínua</span></li>
-              <li><b>2</b><span>frentes: consultoria e recrutamento</span></li>
-              <li><b>4</b><span>pilares: prazo, agenda, KPI e desvio</span></li>
+              <li><b data-en="1y 4m">1a 4m</b><span data-en="of continuous work">de atuação contínua</span></li>
+              <li><b>2</b><span data-en="fronts: consulting and recruitment">frentes: consultoria e recrutamento</span></li>
+              <li><b>4</b><span data-en="pillars: deadline, agenda, KPI and deviation">pilares: prazo, agenda, KPI e desvio</span></li>
             </ul>
             <dl class="case__story">
-              <div><dt>Missão</dt><dd>Garantir a fluidez operacional e o cumprimento das metas estratégicas da consultoria, com planejamento rigoroso e monitoramento contínuo.</dd></div>
-              <div><dt>O que eu fazia</dt><dd>Montava cronogramas detalhados e EAPs para cada projeto de consultoria e recrutamento; organizava fluxos de trabalho e agendas complexas, priorizando o que era crítico; acompanhava o progresso e o desempenho dos times por KPIs, mantendo o padrão de entrega da Harpo.</dd></div>
-              <div><dt>Quando algo atrasava</dt><dd>Investigava a causa, identificava o gargalo e propunha a solução na hora, para corrigir o atraso e evitar que ele se repetisse.</dd></div>
+              <div><dt data-en="Mission">Missão</dt><dd data-en="Ensure operational flow and the achievement of the consultancy's strategic goals, through rigorous planning and continuous monitoring.">Garantir a fluidez operacional e o cumprimento das metas estratégicas da consultoria, com planejamento rigoroso e monitoramento contínuo.</dd></div>
+              <div><dt data-en="What I did">O que eu fazia</dt><dd data-en="Built detailed schedules and WBSs for each consulting and recruitment project; organized workflows and complex agendas, prioritizing what was critical; tracked the progress and performance of the teams through KPIs, keeping Harpo's delivery standard.">Montava cronogramas detalhados e EAPs para cada projeto de consultoria e recrutamento; organizava fluxos de trabalho e agendas complexas, priorizando o que era crítico; acompanhava o progresso e o desempenho dos times por KPIs, mantendo o padrão de entrega da Harpo.</dd></div>
+              <div><dt data-en="When something slipped">Quando algo atrasava</dt><dd data-en="Investigated the cause, identified the bottleneck and proposed an immediate fix, to recover the delay and keep it from happening again.">Investigava a causa, identificava o gargalo e propunha a solução na hora, para corrigir o atraso e evitar que ele se repetisse.</dd></div>
             </dl>
-            <ul class="tags"><li>Gestão de projetos</li><li>EAP</li><li>Cronogramas</li><li>KPIs</li><li>Melhoria de processos</li><li>Excel</li></ul>
+            <ul class="tags"><li data-en="Project management">Gestão de projetos</li><li data-en="WBS">EAP</li><li data-en="Schedules">Cronogramas</li><li>KPIs</li><li data-en="Process improvement">Melhoria de processos</li><li>Excel</li></ul>
           </div>
         </article>
 
         <!-- 02 SCORPIONBITS -->
         <article class="case case--flip reveal" id="scorpionbits">
           <header class="case__head">
-            <p class="case__num">Caso 02 · ScorpionBits</p>
-            <h3>Um estúdio de jogos organizado em sete núcleos.</h3>
-            <p class="case__summary">Estruturação de núcleos, recrutamento e gestão de equipes.</p>
+            <p class="case__num" data-en="Case 02 · ScorpionBits">Caso 02 · ScorpionBits</p>
+            <h3 data-en="A game studio organized into seven teams.">Um estúdio de jogos organizado em sete núcleos.</h3>
+            <p class="case__summary" data-en="Team structure, recruitment and people management.">Estruturação de núcleos, recrutamento e gestão de equipes.</p>
           </header>
           <div class="case__media">
-            <div class="viz viz--orbit" role="img" aria-label="Os sete núcleos da ScorpionBits em volta da logo">
-              <img class="orbit__logo" src="assets/img/sb-logo.webp" width="200" height="245" alt="">
+            <div class="viz viz--orbit" role="img" aria-label="Os sete núcleos da ScorpionBits em volta da logo" data-en-aria-label="ScorpionBits' seven teams around the logo">
+              <img class="orbit__logo" src="assets/img/sb-logo.webp" width="200" height="245" alt="" loading="lazy" decoding="async">
               <ul class="orbit__ring">
-                <li style="--x:50.0%;--y:16.0%;--c:#6aa8e0">Desenvolvimento</li>
-                <li style="--x:76.6%;--y:28.8%;--c:#9e8cff">Criativo</li>
-                <li style="--x:83.1%;--y:57.6%;--c:#fe5876">Game Design &amp; Narrativa</li>
-                <li style="--x:64.8%;--y:80.6%;--c:#ffbf5c">Educação</li>
-                <li style="--x:35.2%;--y:80.6%;--c:#d1ff7a">Marketing &amp; Conteúdo</li>
-                <li style="--x:16.9%;--y:57.6%;--c:#7ce8b5">Comercial &amp; Captação</li>
-                <li style="--x:23.4%;--y:28.8%;--c:#6ad8fe">Gestão &amp; Operações</li>
+                <li style="--x:50.0%;--y:16.0%;--c:#6aa8e0" data-en="Development">Desenvolvimento</li>
+                <li style="--x:76.6%;--y:28.8%;--c:#9e8cff" data-en="Creative">Criativo</li>
+                <li style="--x:83.1%;--y:57.6%;--c:#fe5876" data-en="Game Design &amp; Narrative">Game Design &amp; Narrativa</li>
+                <li style="--x:64.8%;--y:80.6%;--c:#ffbf5c" data-en="Education">Educação</li>
+                <li style="--x:35.2%;--y:80.6%;--c:#d1ff7a" data-en="Marketing &amp; Content">Marketing &amp; Conteúdo</li>
+                <li style="--x:16.9%;--y:57.6%;--c:#7ce8b5" data-en="Sales &amp; Funding">Comercial &amp; Captação</li>
+                <li style="--x:23.4%;--y:28.8%;--c:#6ad8fe" data-en="Management &amp; Operations">Gestão &amp; Operações</li>
               </ul>
             </div>
           </div>
           <div class="case__body">
             <ul class="facts">
-              <li><b>7</b><span>núcleos de atuação</span></li>
-              <li><b>15+</b><span>pessoas alocadas por núcleo</span></li>
-              <li><b>21/21</b><span>tarefas do processo seletivo concluídas</span></li>
+              <li><b>7</b><span data-en="areas of work">núcleos de atuação</span></li>
+              <li><b>15+</b><span data-en="people allocated by team">pessoas alocadas por núcleo</span></li>
+              <li><b>21/21</b><span data-en="hiring process tasks completed">tarefas do processo seletivo concluídas</span></li>
             </ul>
             <dl class="case__story">
-              <div><dt>Desafio</dt><dd>Crescer o estúdio sem perder clareza de papéis: cada área precisava de responsáveis e de um caminho de desenvolvimento.</dd></div>
-              <div><dt>O que eu fiz</dt><dd>Desenhei os sete núcleos (de Desenvolvimento a Gestão &amp; Operações), conduzi o processo seletivo de ponta a ponta e organizei a alocação das pessoas em projetos, com trilhas de capacitação por núcleo.</dd></div>
-              <div><dt>Resultado</dt><dd>Uma estrutura que escala: cada pessoa sabe sua área principal e secundária, e cada projeto sabe a quem recorrer.</dd></div>
+              <div><dt data-en="Challenge">Desafio</dt><dd data-en="Grow the studio without losing role clarity: each area needed owners and a development path.">Crescer o estúdio sem perder clareza de papéis: cada área precisava de responsáveis e de um caminho de desenvolvimento.</dd></div>
+              <div><dt data-en="What I did">O que eu fiz</dt><dd data-en="Designed the seven teams (from Development to Management &amp; Operations), ran the hiring process end to end and organized how people were allocated to projects, with training tracks for each team.">Desenhei os sete núcleos (de Desenvolvimento a Gestão &amp; Operações), conduzi o processo seletivo de ponta a ponta e organizei a alocação das pessoas em projetos, com trilhas de capacitação por núcleo.</dd></div>
+              <div><dt data-en="Result">Resultado</dt><dd data-en="A structure that scales: each person knows their main and secondary area, and each project knows who to turn to.">Uma estrutura que escala: cada pessoa sabe sua área principal e secundária, e cada projeto sabe a quem recorrer.</dd></div>
             </dl>
-            <ul class="tags"><li>Estrutura organizacional</li><li>Recrutamento</li><li>Gestão de pessoas</li><li>Capacitação</li></ul>
-            <a class="link" href="https://scorpionbits.com" target="_blank" rel="noopener">Conhecer a ScorpionBits ↗</a>
+            <ul class="tags"><li data-en="Organizational structure">Estrutura organizacional</li><li data-en="Recruitment">Recrutamento</li><li data-en="People management">Gestão de pessoas</li><li data-en="Training">Capacitação</li></ul>
+            <a class="link" href="https://scorpionbits.com" target="_blank" rel="noopener" data-en="Visit ScorpionBits ↗">Conhecer a ScorpionBits ↗</a>
           </div>
         </article>
 
         <!-- 03 GAMELAB -->
         <article class="case reveal" id="gamelab">
           <header class="case__head">
-            <p class="case__num">Caso 03 · GameLab · SESC</p>
-            <h3>Do zero absoluto a um jogo publicado, em 15 encontros.</h3>
-            <p class="case__summary">Planejamento e execução de um projeto educacional no SESC Araraquara.</p>
+            <p class="case__num" data-en="Case 03 · GameLab · SESC">Caso 03 · GameLab · SESC</p>
+            <h3 data-en="From absolute zero to a published game, in 15 sessions.">Do zero absoluto a um jogo publicado, em 15 encontros.</h3>
+            <p class="case__summary" data-en="Planning and running an educational project at SESC Araraquara.">Planejamento e execução de um projeto educacional no SESC Araraquara.</p>
           </header>
           <div class="case__media">
             <div class="photo-stack">
-              <button type="button" class="ph ph--main" data-full="assets/img/gamelab-turma.webp" data-caption="Turma do GameLab no SESC Araraquara">
-                <img src="assets/img/gamelab-turma.webp" width="1200" height="900" alt="Foto de grupo da turma do GameLab no SESC Araraquara" loading="lazy">
+              <button type="button" class="ph ph--main" data-full="assets/img/gamelab-turma.webp" data-caption="Turma do GameLab no SESC Araraquara" data-en-caption="The GameLab class at SESC Araraquara">
+                <img src="assets/img/gamelab-turma.webp" width="1200" height="900" alt="Foto de grupo da turma do GameLab no SESC Araraquara" data-en-alt="Group photo of the GameLab class at SESC Araraquara" loading="lazy" decoding="async">
               </button>
-              <button type="button" class="ph ph--game" data-full="assets/img/tirania.webp" data-caption="Tirania, o jogo criado e publicado pela turma do GameLab">
-                <img src="assets/img/tirania.webp" width="1023" height="604" alt="Capa do jogo Tirania, criado pela turma" loading="lazy">
-                <span class="ph__label">Jogo publicado pela turma</span>
+              <button type="button" class="ph ph--game" data-full="assets/img/tirania.webp" data-caption="Tirania, o jogo criado e publicado pela turma do GameLab" data-en-caption="Tirania, the game created and published by the GameLab class">
+                <img src="assets/img/tirania.webp" width="1023" height="604" alt="Capa do jogo Tirania, criado pela turma" data-en-alt="Cover art of Tirania, the game made by the class" loading="lazy" decoding="async">
+                <span class="ph__label" data-en="Game published by the class">Jogo publicado pela turma</span>
               </button>
-              <button type="button" class="ph" data-full="assets/img/gamelab-oficina.webp" data-caption="Oficina do GameLab: ideias que viram jogo">
-                <img src="assets/img/gamelab-oficina.webp" width="1200" height="900" alt="Oficina com alunos em roda e o slide Ideias que viram jogo" loading="lazy">
+              <button type="button" class="ph" data-full="assets/img/gamelab-oficina.webp" data-caption="Oficina do GameLab: ideias que viram jogo" data-en-caption="GameLab workshop: ideas that become games">
+                <img src="assets/img/gamelab-oficina.webp" width="1200" height="900" alt="Oficina com alunos em roda e o slide Ideias que viram jogo" data-en-alt="Workshop with students in a circle and the slide Ideas that become games" loading="lazy" decoding="async">
               </button>
             </div>
           </div>
           <div class="case__body">
             <ul class="facts">
-              <li><b>45h</b><span>em 15 aulas de 3h</span></li>
-              <li><b>17</b><span>alunos simultâneos</span></li>
-              <li><b>13/13</b><span>respondentes fariam outra edição</span></li>
+              <li><b>45h</b><span data-en="in 15 three-hour classes">em 15 aulas de 3h</span></li>
+              <li><b>17</b><span data-en="students at once">alunos simultâneos</span></li>
+              <li><b>13/13</b><span data-en="respondents would join another edition">respondentes fariam outra edição</span></li>
             </ul>
             <dl class="case__story">
-              <div><dt>Desafio</dt><dd>Planejar um curso com público, calendário e instituição parceira definidos, e levar iniciantes até um jogo completo dentro desse prazo.</dd></div>
-              <div><dt>O que eu fiz</dt><dd>Planejei o projeto de ponta a ponta (objetivos, plano de ensino, material próprio e cronograma), fiz a ponte com o SESC e coordenei a execução de agosto a setembro de 2026.</dd></div>
-              <div><dt>Resultado</dt><dd>A turma criou e publicou o <a href="https://scorpionbits.itch.io/tirania" target="_blank" rel="noopener">Tirania</a>, e 100% dos respondentes da pesquisa fariam outra edição. O pedido mais comum: mais tempo de curso.</dd></div>
+              <div><dt data-en="Challenge">Desafio</dt><dd data-en="Plan a course with a set audience, calendar and partner institution, and take beginners all the way to a complete game within that timeframe.">Planejar um curso com público, calendário e instituição parceira definidos, e levar iniciantes até um jogo completo dentro desse prazo.</dd></div>
+              <div><dt data-en="What I did">O que eu fiz</dt><dd data-en="Planned the project end to end (goals, teaching plan, original material and schedule), was the bridge with SESC and coordinated delivery from August to September 2026.">Planejei o projeto de ponta a ponta (objetivos, plano de ensino, material próprio e cronograma), fiz a ponte com o SESC e coordenei a execução de agosto a setembro de 2026.</dd></div>
+              <div><dt data-en="Result">Resultado</dt><dd data-en="The class created and published <a href=&quot;https://scorpionbits.itch.io/tirania&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Tirania</a>, and 100% of survey respondents would join another edition. The most common request: more course time.">A turma criou e publicou o <a href="https://scorpionbits.itch.io/tirania" target="_blank" rel="noopener">Tirania</a>, e 100% dos respondentes da pesquisa fariam outra edição. O pedido mais comum: mais tempo de curso.</dd></div>
             </dl>
-            <ul class="tags"><li>Projeto educacional</li><li>Parceria institucional</li><li>Cronograma</li><li>Pesquisa de satisfação</li></ul>
+            <ul class="tags"><li data-en="Educational project">Projeto educacional</li><li data-en="Institutional partnership">Parceria institucional</li><li data-en="Schedule">Cronograma</li><li data-en="Satisfaction survey">Pesquisa de satisfação</li></ul>
           </div>
         </article>
 
         <!-- 04 AGROBITS -->
         <article class="case case--flip reveal" id="agrobits">
           <header class="case__head">
-            <p class="case__num">Caso 04 · AgroBits</p>
-            <h3>Uma ideia transformada em proposta de edital, no prazo.</h3>
-            <p class="case__summary">Planejamento, pitch e inscrição em edital de inovação.</p>
+            <p class="case__num" data-en="Case 04 · AgroBits">Caso 04 · AgroBits</p>
+            <h3 data-en="An idea turned into a grant proposal, on time.">Uma ideia transformada em proposta de edital, no prazo.</h3>
+            <p class="case__summary" data-en="Planning, pitch and application to an innovation grant.">Planejamento, pitch e inscrição em edital de inovação.</p>
           </header>
           <div class="case__media">
-            <div class="viz viz--pitch" role="img" aria-label="Linha do projeto AgroBits: plano, pitch e inscrição no edital, todas concluídas">
+            <div class="viz viz--pitch" role="img" aria-label="Linha do projeto AgroBits: plano, pitch e inscrição no edital, todas concluídas" data-en-aria-label="AgroBits project line: plan, pitch and grant application, all completed">
               <div class="pitch__slide">
-                <span class="pitch__tag">Edital de inovação</span>
+                <span class="pitch__tag" data-en="Innovation grant">Edital de inovação</span>
                 <p class="pitch__title">AgroBits</p>
-                <p class="pitch__sub">Tecnologia para o campo</p>
+                <p class="pitch__sub" data-en="Technology for agriculture">Tecnologia para o campo</p>
                 <div class="pitch__bar"><i></i></div>
-                <p class="pitch__done">16/16 tarefas concluídas</p>
+                <p class="pitch__done" data-en="16/16 tasks completed">16/16 tarefas concluídas</p>
               </div>
               <ol class="pitch__steps">
-                <li><span>✓</span>Plano do projeto</li>
+                <li><span>✓</span><span data-en="Project plan">Plano do projeto</span></li>
                 <li><span>✓</span>Pitch</li>
-                <li><span>✓</span>Inscrição no edital</li>
+                <li><span>✓</span><span data-en="Grant application">Inscrição no edital</span></li>
               </ol>
             </div>
           </div>
           <div class="case__body">
             <dl class="case__story">
-              <div><dt>Desafio</dt><dd>Transformar uma ideia para o agronegócio em um projeto convincente e completo, cumprindo todos os requisitos e o prazo do edital.</dd></div>
-              <div><dt>O que eu fiz</dt><dd>Planejei problema, solução, escopo, cronograma e orçamento; estruturei o pitch; organizei a documentação e conduzi a inscrição.</dd></div>
-              <div><dt>Resultado</dt><dd>Proposta completa submetida dentro do prazo, com todas as tarefas do projeto concluídas, além de plano e pitch reaproveitáveis em novas oportunidades.</dd></div>
+              <div><dt data-en="Challenge">Desafio</dt><dd data-en="Turn an agribusiness idea into a convincing, complete project, meeting every requirement and the grant deadline.">Transformar uma ideia para o agronegócio em um projeto convincente e completo, cumprindo todos os requisitos e o prazo do edital.</dd></div>
+              <div><dt data-en="What I did">O que eu fiz</dt><dd data-en="Planned the problem, solution, scope, schedule and budget; structured the pitch; organized the documentation and handled the application.">Planejei problema, solução, escopo, cronograma e orçamento; estruturei o pitch; organizei a documentação e conduzi a inscrição.</dd></div>
+              <div><dt data-en="Result">Resultado</dt><dd data-en="A complete proposal submitted on time, with every project task completed, plus a plan and pitch reusable for new opportunities.">Proposta completa submetida dentro do prazo, com todas as tarefas do projeto concluídas, além de plano e pitch reaproveitáveis em novas oportunidades.</dd></div>
             </dl>
-            <ul class="tags"><li>Inovação</li><li>Pitch</li><li>Editais e captação</li><li>Orçamento</li></ul>
+            <ul class="tags"><li data-en="Innovation">Inovação</li><li>Pitch</li><li data-en="Grants and fundraising">Editais e captação</li><li data-en="Budget">Orçamento</li></ul>
           </div>
         </article>
 
         <!-- 05 HACKATHON IFOOD -->
         <article class="case reveal" id="ifood">
           <header class="case__head">
-            <p class="case__num">Caso 05 · Hackathon SEMCOMP × iFood</p>
-            <h3>Um produto de IA do zero ao pitch, em 23 horas.</h3>
-            <p class="case__summary">Hackathon "Vendendo com Agentes", em São Carlos: o Match, um agente que monta pedidos em grupo pelo MCP do iFood.</p>
+            <p class="case__num" data-en="Case 05 · SEMCOMP × iFood Hackathon">Caso 05 · Hackathon SEMCOMP × iFood</p>
+            <h3 data-en="An AI product from zero to pitch, in 23 hours.">Um produto de IA do zero ao pitch, em 23 horas.</h3>
+            <p class="case__summary" data-en="&quot;Selling with Agents&quot; hackathon in São Carlos: Match, an agent that builds group orders through the iFood MCP.">Hackathon "Vendendo com Agentes", em São Carlos: o Match, um agente que monta pedidos em grupo pelo MCP do iFood.</p>
           </header>
           <div class="case__media">
             <div class="viz viz--ifood">
-              <button type="button" class="if__cover" data-full="assets/img/ifood-pitch-capa.webp" data-caption="Capa do pitch do Match · Hackathon SEMCOMP × iFood 2026">
-                <img src="assets/img/ifood-pitch-capa.webp" width="1600" height="900" alt="Capa do pitch: Match, diga o que você precisa e o Match resolve no iFood" loading="lazy">
+              <button type="button" class="if__cover" data-full="assets/img/ifood-pitch-capa.webp" data-caption="Capa do pitch do Match · Hackathon SEMCOMP × iFood 2026" data-en-caption="Match pitch cover · SEMCOMP × iFood Hackathon 2026">
+                <img src="assets/img/ifood-pitch-capa.webp" width="1600" height="900" alt="Capa do pitch: Match, diga o que você precisa e o Match resolve no iFood" data-en-alt="Pitch cover: Match, say what you need and Match sorts it out on iFood" loading="lazy" decoding="async">
               </button>
               <div class="if__phones">
-                <button type="button" data-full="assets/img/ifood-tela-avaliacao.webp" data-caption="Agentes das lojas disputam o pedido"><img src="assets/img/ifood-tela-avaliacao.webp" width="390" height="780" alt="Tela do app: como o Match avaliou cada loja" loading="lazy"></button>
-                <button type="button" data-full="assets/img/ifood-tela-pedido.webp" data-caption="O pedido do grupo montado pelo Match"><img src="assets/img/ifood-tela-pedido.webp" width="390" height="780" alt="Tela do app: o pedido do grupo" loading="lazy"></button>
-                <button type="button" data-full="assets/img/ifood-tela-vaquinha.webp" data-caption="Cada um paga a sua parte, com Pix"><img src="assets/img/ifood-tela-vaquinha.webp" width="390" height="780" alt="Tela do app: vaquinha com Pix" loading="lazy"></button>
+                <button type="button" data-full="assets/img/ifood-tela-avaliacao.webp" data-caption="Agentes das lojas disputam o pedido" data-en-caption="Store agents compete for the order"><img src="assets/img/ifood-tela-avaliacao.webp" width="390" height="780" alt="Tela do app: como o Match avaliou cada loja" data-en-alt="App screen: how Match rated each store" loading="lazy" decoding="async"></button>
+                <button type="button" data-full="assets/img/ifood-tela-pedido.webp" data-caption="O pedido do grupo montado pelo Match" data-en-caption="The group order put together by Match"><img src="assets/img/ifood-tela-pedido.webp" width="390" height="780" alt="Tela do app: o pedido do grupo" data-en-alt="App screen: the group order" loading="lazy" decoding="async"></button>
+                <button type="button" data-full="assets/img/ifood-tela-vaquinha.webp" data-caption="Cada um paga a sua parte, com Pix" data-en-caption="Everyone pays their share, with Pix"><img src="assets/img/ifood-tela-vaquinha.webp" width="390" height="780" alt="Tela do app: vaquinha com Pix" data-en-alt="App screen: splitting the bill with Pix" loading="lazy" decoding="async"></button>
               </div>
             </div>
           </div>
           <div class="case__body">
             <ul class="facts">
-              <li><b>23h</b><span>do início à submissão</span></li>
-              <li><b>6</b><span>entregáveis para a banca</span></li>
-              <li><b>42</b><span>bugs registrados e triados nos testes</span></li>
+              <li><b>23h</b><span data-en="from kickoff to submission">do início à submissão</span></li>
+              <li><b>6</b><span data-en="deliverables for the judges">entregáveis para a banca</span></li>
+              <li><b>42</b><span data-en="bugs logged and triaged in testing">bugs registrados e triados nos testes</span></li>
             </ul>
             <dl class="case__story">
-              <div><dt>Desafio</dt><dd>Com 4 pessoas e prazo fixo, entregar app funcionando, proposta de negócio, documento técnico e pitch, usando uma integração real do iFood que ainda oscilava.</dd></div>
-              <div><dt>O que eu fiz</dt><dd>Fui o apresentador principal do pitch e conduzi os testes no ambiente real do iFood: rodadas de teste com fila de prioridades, registro de cada bug com evidência e devolutiva para quem corrigia, até achar a causa de um erro que travava a equipe.</dd></div>
-              <div><dt>Resultado</dt><dd>Protótipo funcionando nos modos de demonstração e real, com os 6 entregáveis submetidos no prazo e o pitch apresentado à banca.</dd></div>
+              <div><dt data-en="Challenge">Desafio</dt><dd data-en="With 4 people and a fixed deadline, deliver a working app, business proposal, technical document and pitch, on top of a real iFood integration that was still unstable.">Com 4 pessoas e prazo fixo, entregar app funcionando, proposta de negócio, documento técnico e pitch, usando uma integração real do iFood que ainda oscilava.</dd></div>
+              <div><dt data-en="What I did">O que eu fiz</dt><dd data-en="I was the lead presenter of the pitch and ran testing in iFood's real environment: test rounds with a priority queue, every bug logged with evidence and feedback to whoever was fixing it, until we found the cause of an error that was blocking the team.">Fui o apresentador principal do pitch e conduzi os testes no ambiente real do iFood: rodadas de teste com fila de prioridades, registro de cada bug com evidência e devolutiva para quem corrigia, até achar a causa de um erro que travava a equipe.</dd></div>
+              <div><dt data-en="Result">Resultado</dt><dd data-en="A prototype working in both demo and real modes, with all 6 deliverables submitted on time and the pitch presented to the judges.">Protótipo funcionando nos modos de demonstração e real, com os 6 entregáveis submetidos no prazo e o pitch apresentado à banca.</dd></div>
             </dl>
-            <ul class="tags"><li>Hackathon</li><li>Pitch</li><li>Testes e QA</li><li>Priorização</li><li>IA</li></ul>
-            <a class="link" href="https://github.com/scorpion-bits-account/Hackaton-Ifood" target="_blank" rel="noopener">Ver o projeto no GitHub ↗</a>
+            <ul class="tags"><li>Hackathon</li><li>Pitch</li><li data-en="Testing and QA">Testes e QA</li><li data-en="Prioritization">Priorização</li><li data-en="AI">IA</li></ul>
+            <a class="link" href="https://github.com/scorpion-bits-account/Hackaton-Ifood" target="_blank" rel="noopener" data-en="See the project on GitHub ↗">Ver o projeto no GitHub ↗</a>
           </div>
         </article>
 
         <!-- 06 HUB -->
         <article class="case case--flip case--feature reveal" id="hub">
           <header class="case__head">
-            <p class="case__num">Caso 06 · HUB</p>
-            <h3>Dez projetos ao mesmo tempo, sem perder um prazo de vista.</h3>
-            <p class="case__summary">Gestão de portfólio com Kanban, indicadores e controle de prazos.</p>
+            <p class="case__num" data-en="Case 06 · HUB">Caso 06 · HUB</p>
+            <h3 data-en="Ten projects at once, without losing sight of a single deadline.">Dez projetos ao mesmo tempo, sem perder um prazo de vista.</h3>
+            <p class="case__summary" data-en="Portfolio management with Kanban, KPIs and deadline control.">Gestão de portfólio com Kanban, indicadores e controle de prazos.</p>
           </header>
           <div class="case__media">
-            <div class="viz viz--kanban" role="img" aria-label="Quadro Kanban com colunas A fazer, Fazendo, Revisão e Feito, e um gráfico de tarefas concluídas subindo">
+            <div class="viz viz--kanban" role="img" aria-label="Quadro Kanban com colunas A fazer, Fazendo, Revisão e Feito, e um gráfico de tarefas concluídas subindo" data-en-aria-label="Kanban board with To do, Doing, Review and Done columns, and a chart of completed tasks going up">
               <div class="kb__top">
-                <span class="kb__title">Portfólio · 10 projetos</span>
-                <span class="kb__kpi"><b>160+</b> tarefas</span>
+                <span class="kb__title" data-en="Portfolio · 10 projects">Portfólio · 10 projetos</span>
+                <span class="kb__kpi"><b>160+</b> <span data-en="tasks">tarefas</span></span>
               </div>
               <div class="kb__cols">
-                <div class="kb__col"><p>A fazer</p><i></i><i></i><i class="s"></i></div>
-                <div class="kb__col"><p>Fazendo</p><i class="hot"></i><i></i></div>
-                <div class="kb__col"><p>Revisão</p><i></i><i class="s"></i></div>
-                <div class="kb__col kb__col--done"><p>Feito</p><i></i><i></i><i></i><i class="s"></i></div>
+                <div class="kb__col"><p data-en="To do">A fazer</p><i></i><i></i><i class="s"></i></div>
+                <div class="kb__col"><p data-en="Doing">Fazendo</p><i class="hot"></i><i></i></div>
+                <div class="kb__col"><p data-en="Review">Revisão</p><i></i><i class="s"></i></div>
+                <div class="kb__col kb__col--done"><p data-en="Done">Feito</p><i></i><i></i><i></i><i class="s"></i></div>
               </div>
               <div class="kb__bars" aria-hidden="true">
                 <span style="--h:40%"></span><span style="--h:55%"></span><span style="--h:48%"></span><span style="--h:70%"></span><span style="--h:62%"></span><span style="--h:85%"></span><span style="--h:78%"></span><span style="--h:95%"></span>
@@ -377,16 +446,16 @@
           </div>
           <div class="case__body">
             <ul class="facts">
-              <li><b>10</b><span>projetos simultâneos</span></li>
-              <li><b>160+</b><span>tarefas acompanhadas</span></li>
-              <li><b>4</b><span>frentes: jogos, cursos, editais e marketing</span></li>
+              <li><b>10</b><span data-en="simultaneous projects">projetos simultâneos</span></li>
+              <li><b>160+</b><span data-en="tasks tracked">tarefas acompanhadas</span></li>
+              <li><b>4</b><span data-en="fronts: games, courses, grants and marketing">frentes: jogos, cursos, editais e marketing</span></li>
             </ul>
             <dl class="case__story">
-              <div><dt>Desafio</dt><dd>Manter jogos, cursos, editais e marketing rodando em paralelo, com equipes compartilhadas, sem perder prazo nem visibilidade.</dd></div>
-              <div><dt>O que eu fiz</dt><dd>Organizei cada projeto em quadros Kanban com responsáveis claros, defini indicadores de andamento, implantei marcos com revisão periódica e centralizei reuniões, horas e documentação no HUB.</dd></div>
-              <div><dt>Resultado</dt><dd>Uma visão única do portfólio: o que está atrasado, quem está sobrecarregado e o que precisa de decisão aparece em segundos.</dd></div>
+              <div><dt data-en="Challenge">Desafio</dt><dd data-en="Keep games, courses, grants and marketing running in parallel, with shared teams, without losing deadlines or visibility.">Manter jogos, cursos, editais e marketing rodando em paralelo, com equipes compartilhadas, sem perder prazo nem visibilidade.</dd></div>
+              <div><dt data-en="What I did">O que eu fiz</dt><dd data-en="Organized each project into Kanban boards with clear owners, defined progress indicators, set milestones with periodic reviews and centralized meetings, hours and documentation in the HUB.">Organizei cada projeto em quadros Kanban com responsáveis claros, defini indicadores de andamento, implantei marcos com revisão periódica e centralizei reuniões, horas e documentação no HUB.</dd></div>
+              <div><dt data-en="Result">Resultado</dt><dd data-en="A single view of the portfolio: what is late, who is overloaded and what needs a decision shows up in seconds.">Uma visão única do portfólio: o que está atrasado, quem está sobrecarregado e o que precisa de decisão aparece em segundos.</dd></div>
             </dl>
-            <ul class="tags"><li>Portfólio de projetos</li><li>Kanban</li><li>KPIs</li><li>Controle de prazos</li></ul>
+            <ul class="tags"><li data-en="Project portfolio">Portfólio de projetos</li><li>Kanban</li><li>KPIs</li><li data-en="Deadline control">Controle de prazos</li></ul>
           </div>
         </article>
       </div>
@@ -396,65 +465,191 @@
     <section class="section section--timeline" id="trajetoria">
       <div class="wrap">
         <header class="sec-head reveal">
-          <p class="eyebrow">03 · Trajetória</p>
-          <h2>Do atendimento à gestão, <em>sempre</em> com gente.</h2>
+          <p class="eyebrow" data-en="03 · Career">03 · Trajetória</p>
+          <h2 data-en="From customer service to management, <em>always</em> with people.">Do atendimento à gestão, <em>sempre</em> com gente.</h2>
         </header>
         <ol class="timeline">
           <li class="tl reveal">
-            <p class="tl__date">jan · abr/2025</p>
+            <p class="tl__date" data-en="Jan – Apr 2025">jan · abr/2025</p>
             <div class="tl__body">
-              <h3>Recuperador de Crédito</h3>
-              <p class="tl__org">Concilig · temporário · Araraquara · remoto</p>
-              <p>Atendimento e negociação direta com clientes: onde aprendi a ouvir, comunicar com clareza e conduzir uma conversa até um acordo.</p>
-              <ul class="tl__tags"><li>Comunicação</li><li>Negociação</li><li>Vendas</li></ul>
+              <h3 data-en="Credit Recovery Agent">Recuperador de Crédito</h3>
+              <p class="tl__org" data-en="Concilig · temporary · Araraquara · remote">Concilig · temporário · Araraquara · remoto</p>
+              <p data-en="Customer service and direct negotiation with clients: where I learned to listen, communicate clearly and lead a conversation to an agreement.">Atendimento e negociação direta com clientes: onde aprendi a ouvir, comunicar com clareza e conduzir uma conversa até um acordo.</p>
+              <ul class="tl__tags"><li data-en="Communication">Comunicação</li><li data-en="Negotiation">Negociação</li><li data-en="Sales">Vendas</li></ul>
             </div>
           </li>
           <li class="tl reveal">
-            <p class="tl__date">mar · set/2025</p>
+            <p class="tl__date" data-en="Mar – Sep 2025">mar · set/2025</p>
             <div class="tl__body">
-              <h3>Consultor de Marketing</h3>
-              <p class="tl__org">AlphaMec Empresa Jr. · Araraquara · híbrido</p>
-              <p>Desenvolvi e implementei estratégias de engajamento e fortalecimento da marca nas redes sociais: criação de conteúdo para várias plataformas e otimização das publicações a partir da análise de métricas de alcance e interação. Trabalhei junto às equipes técnicas para traduzir os serviços de engenharia mecânica em uma comunicação clara e direcionada ao público, impulsionando o reconhecimento da AlphaMec no setor.</p>
-              <ul class="tl__tags"><li>Estratégia de marketing</li><li>Redes sociais</li><li>Métricas</li><li>Comunicação</li></ul>
+              <h3 data-en="Marketing Consultant">Consultor de Marketing</h3>
+              <p class="tl__org" data-en="AlphaMec Empresa Jr. (junior enterprise) · Araraquara · hybrid">AlphaMec Empresa Jr. · Araraquara · híbrido</p>
+              <p data-en="Developed and implemented engagement and brand-building strategies on social media: content creation for several platforms and optimization of posts based on reach and interaction metrics. Worked closely with the technical teams to translate mechanical engineering services into clear, audience-focused communication, increasing AlphaMec's recognition in the sector.">Desenvolvi e implementei estratégias de engajamento e fortalecimento da marca nas redes sociais: criação de conteúdo para várias plataformas e otimização das publicações a partir da análise de métricas de alcance e interação. Trabalhei junto às equipes técnicas para traduzir os serviços de engenharia mecânica em uma comunicação clara e direcionada ao público, impulsionando o reconhecimento da AlphaMec no setor.</p>
+              <ul class="tl__tags"><li data-en="Marketing strategy">Estratégia de marketing</li><li data-en="Social media">Redes sociais</li><li data-en="Metrics">Métricas</li><li data-en="Communication">Comunicação</li></ul>
             </div>
           </li>
           <li class="tl reveal">
-            <p class="tl__date">jul/2025 · out/2026</p>
+            <p class="tl__date" data-en="Jul 2025 – Oct 2026">jul/2025 · out/2026</p>
             <div class="tl__body">
-              <h3>Assistente de Gestão de Projetos</h3>
-              <p class="tl__org">Harpo Tecnologia de Dados · terceirizado · remoto</p>
-              <p>1 ano e 4 meses em projetos de consultoria e recrutamento: cronogramas, EAPs, agendas, KPIs e análise de desvios.</p>
-              <a class="tl__link" href="#harpo">Ver a experiência ↑</a>
+              <h3 data-en="Project Management Assistant">Assistente de Gestão de Projetos</h3>
+              <p class="tl__org" data-en="Harpo Tecnologia de Dados · outsourced · remote">Harpo Tecnologia de Dados · terceirizado · remoto</p>
+              <p data-en="1 year and 4 months on consulting and recruitment projects: schedules, WBSs, agendas, KPIs and deviation analysis.">1 ano e 4 meses em projetos de consultoria e recrutamento: cronogramas, EAPs, agendas, KPIs e análise de desvios.</p>
+              <a class="tl__link" href="#harpo" data-en="See the experience ↑">Ver a experiência ↑</a>
             </div>
           </li>
           <li class="tl reveal">
-            <p class="tl__date">ago · set/2026</p>
+            <p class="tl__date" data-en="Aug – Sep 2026">ago · set/2026</p>
             <div class="tl__body">
-              <h3>Planejamento e execução do GameLab</h3>
+              <h3 data-en="Planning and running GameLab">Planejamento e execução do GameLab</h3>
               <p class="tl__org">SESC Araraquara</p>
-              <p>Curso de 45h em 15 encontros: 17 alunos e um jogo publicado pela turma.</p>
-              <a class="tl__link" href="#gamelab">Ver o caso ↑</a>
+              <p data-en="A 45-hour course in 15 sessions: 17 students and a game published by the class.">Curso de 45h em 15 encontros: 17 alunos e um jogo publicado pela turma.</p>
+              <a class="tl__link" href="#gamelab" data-en="See the case ↑">Ver o caso ↑</a>
             </div>
           </li>
           <li class="tl reveal">
-            <p class="tl__date">out/2026</p>
+            <p class="tl__date" data-en="Oct 2026">out/2026</p>
             <div class="tl__body">
-              <h3>Apresentador do pitch e testes</h3>
-              <p class="tl__org">Hackathon SEMCOMP × iFood · São Carlos</p>
-              <p>23 horas do zero ao pitch do Match, um agente de pedidos em grupo pelo MCP do iFood.</p>
-              <a class="tl__link" href="#ifood">Ver o caso ↑</a>
+              <h3 data-en="Pitch presenter and testing">Apresentador do pitch e testes</h3>
+              <p class="tl__org" data-en="SEMCOMP × iFood Hackathon · São Carlos">Hackathon SEMCOMP × iFood · São Carlos</p>
+              <p data-en="23 hours from zero to the pitch of Match, a group-ordering agent built on the iFood MCP.">23 horas do zero ao pitch do Match, um agente de pedidos em grupo pelo MCP do iFood.</p>
+              <a class="tl__link" href="#ifood" data-en="See the case ↑">Ver o caso ↑</a>
             </div>
           </li>
           <li class="tl reveal tl--now">
-            <p class="tl__date">mai/2026 · atual</p>
+            <p class="tl__date" data-en="May 2026 · present">mai/2026 · atual</p>
             <div class="tl__body">
-              <h3>Cofundador</h3>
-              <p class="tl__org">ScorpionBits · estúdio e escola de jogos</p>
-              <p>Estruturei os sete núcleos, conduzi o processo seletivo e faço a gestão do portfólio de projetos no HUB: Kanban, indicadores e prazos.</p>
-              <a class="tl__link" href="#scorpionbits">Ver o caso ↑</a>
+              <h3 data-en="Co-founder">Cofundador</h3>
+              <p class="tl__org" data-en="ScorpionBits · game studio and school">ScorpionBits · estúdio e escola de jogos</p>
+              <p data-en="I structured the seven teams, ran the hiring process and manage the project portfolio in the HUB: Kanban, KPIs and deadlines.">Estruturei os sete núcleos, conduzi o processo seletivo e faço a gestão do portfólio de projetos no HUB: Kanban, indicadores e prazos.</p>
+              <a class="tl__link" href="#scorpionbits" data-en="See the case ↑">Ver o caso ↑</a>
             </div>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- ================= ENSINO ================= -->
+    <section class="section section--teach" id="ensino">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-en="04 · Teaching">04 · Ensino</p>
+          <h2 data-en="Teaching is also <em>delivering</em>.">Ensinar também é <em>entregar</em>.</h2>
+          <p class="sec-lead" data-en="Workshops, courses and talks on programming and game development, from planning to the classroom.">Oficinas, cursos e palestras de programação e desenvolvimento de jogos, do planejamento à sala de aula.</p>
+        </header>
+        <ul class="teach">
+          <li class="teach__item reveal">
+            <span class="status status--done" data-en="Done">Realizado</span>
+            <h3 data-en="GameLab: game development workshops">GameLab: oficinas de desenvolvimento de jogos</h3>
+            <p class="teach__org" data-en="SESC Araraquara · Aug – Sep 2026">SESC Araraquara · ago · set/2026</p>
+            <p data-en="45 hours of workshops in Godot, from absolute zero to a game published by the class.">45 horas de oficinas em Godot, do zero absoluto a um jogo publicado pela turma.</p>
+          </li>
+          <li class="teach__item reveal">
+            <span class="status status--done" data-en="Done">Realizado</span>
+            <h3 data-en="Game development mini-course">Minicurso de desenvolvimento de jogos</h3>
+            <p class="teach__org" data-en="IFSP Araraquara · Semana da Informática · Oct 2026">IFSP Araraquara · Semana da Informática · out/2026</p>
+            <p data-en="In two classes, students built a game from scratch in Godot.">Em duas aulas, a turma criou um jogo do zero em Godot.</p>
+          </li>
+          <li class="teach__item reveal">
+            <span class="status status--done" data-en="Done">Realizado</span>
+            <h3 data-en="Git and GitHub course">Curso de Git e GitHub</h3>
+            <p class="teach__org">IFSP Araraquara</p>
+            <p data-en="Version control and collaboration on GitHub for students.">Versionamento e colaboração no GitHub para estudantes.</p>
+          </li>
+          <li class="teach__item reveal">
+            <span class="status status--done" data-en="Done">Realizado</span>
+            <h3 data-en="Talk: the game development market">Palestra: o mercado de desenvolvimento de jogos</h3>
+            <p class="teach__org" data-en="IFSP Araraquara · Oct 2026">IFSP Araraquara · out/2026</p>
+            <p data-en="An overview of the game market in Brazil for a packed auditorium.">Panorama do mercado de jogos no Brasil para um auditório cheio.</p>
+          </li>
+          <li class="teach__item teach__item--next reveal">
+            <span class="status status--next" data-en="Contracted · planned for 2027">Contratado · previsto para 2027</span>
+            <h3 data-en="Pilot course on GitHub Copilot">Curso piloto sobre GitHub Copilot</h3>
+            <p class="teach__org">DIO</p>
+            <p data-en="Hired by DIO to produce a pilot course on GitHub Copilot, with a project challenge and two live mentoring sessions. This is upcoming work: the course has not been delivered yet.">Contratado pela DIO para produzir um curso piloto sobre GitHub Copilot, com desafio de projeto e duas mentorias ao vivo. É uma atividade futura: o curso ainda não foi realizado.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= FORMAÇÃO E COMPETÊNCIAS ================= -->
+    <section class="section section--skills" id="competencias">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-en="05 · Education and skills">05 · Formação e competências</p>
+          <h2 data-en="What I bring <em>to the table</em>.">O que eu levo <em>para a mesa</em>.</h2>
+        </header>
+
+        <article class="degree reveal" id="formacao" aria-labelledby="formacao-titulo">
+          <div class="degree__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>
+          </div>
+          <div>
+            <p class="degree__kicker" data-en="Higher education · in progress">Ensino superior · em andamento</p>
+            <h3 id="formacao-titulo" data-en="Systems Analysis and Development <small>(Análise e Desenvolvimento de Sistemas)</small>">Análise e Desenvolvimento de Sistemas</h3>
+            <p class="degree__org" data-en="Instituto Federal de São Paulo (IFSP) · Araraquara Campus">Instituto Federal de São Paulo (IFSP) · Campus Araraquara</p>
+          </div>
+          <p class="degree__status" data-en="Currently in the 2nd semester">Atualmente no 2º semestre</p>
+        </article>
+
+        <div class="skills">
+          <section class="skill-group reveal" aria-labelledby="sk-gestao">
+            <h3 id="sk-gestao" data-en="Management and operations">Gestão e operações</h3>
+            <ul class="chips">
+              <li data-en="Project management">Gestão de projetos</li><li data-en="WBS (EAP)">EAP / WBS</li><li>Kanban &amp; Scrum</li><li data-en="Schedules and milestones">Cronogramas e marcos</li><li>KPIs</li><li data-en="Risk management">Gestão de riscos</li><li data-en="Requirements gathering">Levantamento de requisitos</li><li data-en="Team management">Gestão de equipes</li><li data-en="Recruitment and selection">Recrutamento e seleção</li><li data-en="Strategic planning">Planejamento estratégico</li><li data-en="Business prospecting">Prospecção comercial</li><li data-en="Grants and fundraising">Editais e captação de recursos</li>
+            </ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-prog">
+            <h3 id="sk-prog" data-en="Programming">Programação</h3>
+            <p class="skill-level"><span data-en="Advanced">Avançado</span> <small data-en="(self-assessed)">(autodeclarado)</small></p>
+            <ul class="chips chips--code">
+              <li>HTML / HTML5</li><li>JavaScript</li><li>Java</li><li>C</li><li>C#</li><li>GDScript</li>
+            </ul>
+            <p class="skill-level"><span data-en="Intermediate">Intermediário</span> <small data-en="(self-assessed)">(autodeclarado)</small></p>
+            <ul class="chips chips--code">
+              <li>TypeScript</li><li>Python</li>
+            </ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-edu">
+            <h3 id="sk-edu" data-en="Education and creation">Educação e criação</h3>
+            <ul class="chips">
+              <li>Godot</li><li>Git &amp; GitHub</li><li>GitHub Copilot</li><li data-en="Educational planning">Planejamento educacional</li><li data-en="Programming instruction">Instrutoria de programação</li><li data-en="Game QA and testing">QA e testes de jogos</li><li>FL Studio</li><li data-en="Music and sound design">Música e sound design</li><li data-en="Communication and public speaking">Comunicação e oratória</li>
+            </ul>
+          </section>
+          <section class="skill-group reveal" aria-labelledby="sk-lang">
+            <h3 id="sk-lang" data-en="Languages">Idiomas</h3>
+            <dl class="langs">
+              <div><dt data-en="Portuguese">Português</dt><dd data-en="Native">Nativo</dd></div>
+              <div><dt data-en="English">Inglês</dt><dd data-en="Reading, writing and listening; basic conversation">Leitura, escrita e compreensão auditiva; conversação básica</dd></div>
+            </dl>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONQUISTAS ================= -->
+    <section class="section section--wins" id="conquistas">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-en="06 · Achievements and recognition">06 · Conquistas e reconhecimento</p>
+          <h2 data-en="What has happened, and <em>what comes next</em>.">O que já aconteceu e <em>o que vem aí</em>.</h2>
+        </header>
+        <div class="wins">
+          <div class="wins__col reveal">
+            <h3 class="wins__title"><span class="status status--done" data-en="Done">Realizado</span></h3>
+            <ul class="wins__list">
+              <li><b data-en="ScorpionBits joined the Araraquara Business Incubator">ScorpionBits na Incubadora de Empresas de Araraquara</b><span data-en="Nov 2026">nov/2026</span></li>
+              <li><b data-en="Crie Games acceleration program">Aceleração Crie Games</b><span data-en="Participation · Sebrae">Participação · Sebrae</span></li>
+              <li><b data-en="SP2B event">Evento SP2B</b><span data-en="Participation">Participação</span></li>
+              <li><b data-en="IFSP Open Data Hackathon">Hackathon de Dados Abertos do IFSP</b><span data-en="Organization, together with CEPIN">Organização, junto ao CEPIN</span></li>
+            </ul>
+          </div>
+          <div class="wins__col wins__col--next reveal">
+            <h3 class="wins__title"><span class="status status--next" data-en="Coming up">Próximos passos</span></h3>
+            <ul class="wins__list">
+              <li><b data-en="Sebrae ALI program">Programa ALI do Sebrae</b><span data-en="Invitation · 2027">Convite · 2027</span></li>
+              <li><b data-en="Pilot course on GitHub Copilot">Curso piloto sobre GitHub Copilot</b><span data-en="Contracted by DIO · planned for 2027">Contratado pela DIO · previsto para 2027</span></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -462,18 +657,18 @@
     <section class="section" id="bastidores">
       <div class="wrap">
         <header class="sec-head reveal">
-          <p class="eyebrow">04 · Bastidores</p>
-          <h2>Gestão que acontece <em>na sala</em>, não só na planilha.</h2>
+          <p class="eyebrow" data-en="07 · Behind the scenes">07 · Bastidores</p>
+          <h2 data-en="Management that happens <em>in the room</em>, not just in the spreadsheet.">Gestão que acontece <em>na sala</em>, não só na planilha.</h2>
         </header>
         <ul class="gallery reveal">
-          <li class="g-a"><button type="button" data-full="assets/img/gamelab-pixel.webp" data-caption="Aula de pixel art no GameLab · SESC Araraquara"><img src="assets/img/gamelab-pixel.webp" width="800" height="1421" alt="Turma acompanha a aula de pixel art nos notebooks" loading="lazy"></button></li>
-          <li class="g-b"><button type="button" data-full="assets/img/ifsp-palco.webp" data-caption="Palestra no auditório do IFSP Araraquara"><img src="assets/img/ifsp-palco.webp" width="1280" height="721" alt="Palestrante no palco do auditório do IFSP diante da plateia" loading="lazy"></button></li>
-          <li class="g-c"><button type="button" data-full="assets/img/ted-narcisismo-2.webp" data-caption="Palestra Narcisismo · Clubes TED-Ed"><img src="assets/img/ted-narcisismo-2.webp" width="1280" height="720" alt="Thales Hajes no palco do TED-Ed" loading="lazy"></button></li>
-          <li class="g-d"><button type="button" data-full="assets/img/ifsp-minicurso.webp" data-caption="Minicurso de Godot no laboratório do IFSP Araraquara"><img src="assets/img/ifsp-minicurso.webp" width="1280" height="960" alt="Turma no laboratório de informática do IFSP" loading="lazy"></button></li>
-          <li class="g-e"><button type="button" data-full="assets/img/ted-natureza-humana-2.webp" data-caption="Palestra Natureza humana · Clubes TED-Ed"><img src="assets/img/ted-natureza-humana-2.webp" width="1280" height="720" alt="Thales Hajes no palco do TED-Ed com o slide John Locke" loading="lazy"></button></li>
-          <li class="g-g"><button type="button" data-full="assets/img/gamelab-programacao.webp" data-caption="Aula de introdução à programação no GameLab"><img src="assets/img/gamelab-programacao.webp" width="800" height="1421" alt="Aula de programação vista do fundo da sala" loading="lazy"></button></li>
-          <li class="g-f"><button type="button" data-full="assets/img/gamelab-godot.webp" data-caption="Aula de Godot no GameLab · SESC Araraquara"><img src="assets/img/gamelab-godot.webp" width="1280" height="721" alt="Aula com o slide Por quê o Godot? projetado para a turma" loading="lazy"></button></li>
-          <li class="g-h"><button type="button" data-full="assets/img/ted-eterno-retorno-2.webp" data-caption="Palestra Eterno retorno · Clubes TED-Ed"><img src="assets/img/ted-eterno-retorno-2.webp" width="1280" height="720" alt="Thales Hajes no palco do TED-Ed diante do slide da balança" loading="lazy"></button></li>
+          <li class="g-a"><button type="button" data-full="assets/img/gamelab-pixel.webp" data-caption="Aula de pixel art no GameLab · SESC Araraquara" data-en-caption="Pixel art class at GameLab · SESC Araraquara"><img src="assets/img/gamelab-pixel.webp" width="800" height="1421" alt="Turma acompanha a aula de pixel art nos notebooks" data-en-alt="Students follow the pixel art class on their laptops" loading="lazy" decoding="async"></button></li>
+          <li class="g-b"><button type="button" data-full="assets/img/ifsp-palco.webp" data-caption="Palestra no auditório do IFSP Araraquara" data-en-caption="Talk at the IFSP Araraquara auditorium"><img src="assets/img/ifsp-palco.webp" width="1280" height="721" alt="Palestrante no palco do auditório do IFSP diante da plateia" data-en-alt="Speaker on the IFSP auditorium stage in front of the audience" loading="lazy" decoding="async"></button></li>
+          <li class="g-c"><button type="button" data-full="assets/img/ted-narcisismo-2.webp" data-caption="Palestra Narcisismo · Clubes TED-Ed" data-en-caption="Narcisismo (Narcissism) talk · Clubes TED-Ed"><img src="assets/img/ted-narcisismo-2.webp" width="1280" height="720" alt="Thales Hajes no palco do TED-Ed" data-en-alt="Thales Hajes on the TED-Ed stage" loading="lazy" decoding="async"></button></li>
+          <li class="g-d"><button type="button" data-full="assets/img/ifsp-minicurso.webp" data-caption="Minicurso de Godot no laboratório do IFSP Araraquara" data-en-caption="Godot mini-course in the IFSP Araraquara computer lab"><img src="assets/img/ifsp-minicurso.webp" width="1280" height="960" alt="Turma no laboratório de informática do IFSP" data-en-alt="Students in the IFSP computer lab" loading="lazy" decoding="async"></button></li>
+          <li class="g-e"><button type="button" data-full="assets/img/ted-natureza-humana-2.webp" data-caption="Palestra Natureza humana · Clubes TED-Ed" data-en-caption="Natureza humana (Human nature) talk · Clubes TED-Ed"><img src="assets/img/ted-natureza-humana-2.webp" width="1280" height="720" alt="Thales Hajes no palco do TED-Ed com o slide John Locke" data-en-alt="Thales Hajes on the TED-Ed stage with the John Locke slide" loading="lazy" decoding="async"></button></li>
+          <li class="g-g"><button type="button" data-full="assets/img/gamelab-programacao.webp" data-caption="Aula de introdução à programação no GameLab" data-en-caption="Intro to programming class at GameLab"><img src="assets/img/gamelab-programacao.webp" width="800" height="1421" alt="Aula de programação vista do fundo da sala" data-en-alt="Programming class seen from the back of the room" loading="lazy" decoding="async"></button></li>
+          <li class="g-f"><button type="button" data-full="assets/img/gamelab-godot.webp" data-caption="Aula de Godot no GameLab · SESC Araraquara" data-en-caption="Godot class at GameLab · SESC Araraquara"><img src="assets/img/gamelab-godot.webp" width="1280" height="721" alt="Aula com o slide Por quê o Godot? projetado para a turma" data-en-alt="Class with the slide Why Godot? projected for the students" loading="lazy" decoding="async"></button></li>
+          <li class="g-h"><button type="button" data-full="assets/img/ted-eterno-retorno-2.webp" data-caption="Palestra Eterno retorno · Clubes TED-Ed" data-en-caption="Eterno retorno (Eternal return) talk · Clubes TED-Ed"><img src="assets/img/ted-eterno-retorno-2.webp" width="1280" height="720" alt="Thales Hajes no palco do TED-Ed diante do slide da balança" data-en-alt="Thales Hajes on the TED-Ed stage in front of the scales slide" loading="lazy" decoding="async"></button></li>
         </ul>
       </div>
     </section>
@@ -482,29 +677,72 @@
     <section class="section section--method" id="metodo">
       <div class="wrap">
         <header class="sec-head reveal">
-          <p class="eyebrow">05 · Como eu trabalho</p>
-          <h2>Quatro passos, <em>sempre</em> os mesmos.</h2>
+          <p class="eyebrow" data-en="08 · How I work">08 · Como eu trabalho</p>
+          <h2 data-en="Four steps, <em>always</em> the same.">Quatro passos, <em>sempre</em> os mesmos.</h2>
         </header>
         <ol class="method">
-          <li class="reveal"><span>01</span><h3>Entender</h3><p>Escuto as partes interessadas e levanto requisitos antes de propor solução.</p></li>
-          <li class="reveal"><span>02</span><h3>Estruturar</h3><p>Escopo, EAP, papéis e cronograma: cada entrega com dono e prazo.</p></li>
-          <li class="reveal"><span>03</span><h3>Executar</h3><p>Kanban, ritos curtos e remoção de bloqueios para manter o fluxo.</p></li>
-          <li class="reveal"><span>04</span><h3>Medir</h3><p>Indicadores e revisão de prazos para corrigir a rota cedo.</p></li>
+          <li class="reveal"><span>01</span><h3 data-en="Understand">Entender</h3><p data-en="I listen to stakeholders and gather requirements before proposing a solution.">Escuto as partes interessadas e levanto requisitos antes de propor solução.</p></li>
+          <li class="reveal"><span>02</span><h3 data-en="Structure">Estruturar</h3><p data-en="Scope, WBS, roles and schedule: every deliverable with an owner and a deadline.">Escopo, EAP, papéis e cronograma: cada entrega com dono e prazo.</p></li>
+          <li class="reveal"><span>03</span><h3 data-en="Execute">Executar</h3><p data-en="Kanban, short rituals and clearing blockers to keep work flowing.">Kanban, ritos curtos e remoção de bloqueios para manter o fluxo.</p></li>
+          <li class="reveal"><span>04</span><h3 data-en="Measure">Medir</h3><p data-en="KPIs and deadline reviews to correct course early.">Indicadores e revisão de prazos para corrigir a rota cedo.</p></li>
         </ol>
-        <ul class="toolbelt reveal" aria-label="Métodos e ferramentas">
-          <li>Kanban</li><li>Scrum</li><li>EAP / WBS</li><li>Levantamento de requisitos</li><li>Cronograma e marcos</li><li>Gestão de riscos</li><li>KPIs</li><li>Pitch</li><li>Recrutamento e seleção</li><li>Editais de inovação</li><li>Oratória</li>
+        <ul class="toolbelt reveal" aria-label="Métodos e ferramentas" data-en-aria-label="Methods and tools">
+          <li>Kanban</li><li>Scrum</li><li data-en="WBS">EAP / WBS</li><li data-en="Requirements gathering">Levantamento de requisitos</li><li data-en="Schedules and milestones">Cronograma e marcos</li><li data-en="Risk management">Gestão de riscos</li><li>KPIs</li><li>Pitch</li><li data-en="Recruitment and selection">Recrutamento e seleção</li><li data-en="Innovation grants">Editais de inovação</li><li data-en="Public speaking">Oratória</li>
         </ul>
+      </div>
+    </section>
+
+    <!-- ================= CURRÍCULOS =================
+         Para liberar um currículo: salve o PDF em assets/cv/ com o nome indicado em
+         data-cv e troque data-pronto="nao" por data-pronto="sim" no botão. -->
+    <section class="section section--cv" id="curriculos">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-en="09 · Résumés">09 · Currículos profissionais</p>
+          <h2 data-en="One path. <em>Different</em> skill sets.">Uma trajetória. <em>Diferentes</em> competências.</h2>
+          <p class="sec-lead" data-en="Download the résumé that fits the role, in Portuguese or English.">Baixe o currículo da área da vaga, em português ou em inglês.</p>
+        </header>
+        <div class="cvs">
+          <article class="cv reveal">
+            <svg class="cv__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>
+            <h3 data-en="Project Management and Operations">Gestão de Projetos e Operações</h3>
+            <p data-en="Planning, team management, delivery tracking, KPIs and processes.">Planejamento, gestão de equipes, acompanhamento de entregas, indicadores e processos.</p>
+            <div class="cv__actions">
+              <span class="cv-btn" data-cv="assets/cv/gestao-projetos-pt.pdf" data-pronto="nao"><span data-en="Portuguese">Português</span></span>
+              <span class="cv-btn" data-cv="assets/cv/gestao-projetos-en.pdf" data-pronto="nao"><span data-en="English">Inglês</span></span>
+            </div>
+          </article>
+          <article class="cv reveal">
+            <svg class="cv__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>
+            <h3 data-en="Education and Technology Instruction">Educação e Instrutoria de Tecnologia</h3>
+            <p data-en="Teaching programming, game development, AI tools and communication.">Ensino de programação, desenvolvimento de jogos, ferramentas de inteligência artificial e comunicação.</p>
+            <div class="cv__actions">
+              <span class="cv-btn" data-cv="assets/cv/educacao-pt.pdf" data-pronto="nao"><span data-en="Portuguese">Português</span></span>
+              <span class="cv-btn" data-cv="assets/cv/educacao-en.pdf" data-pronto="nao"><span data-en="English">Inglês</span></span>
+            </div>
+          </article>
+          <article class="cv reveal">
+            <svg class="cv__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+            <h3 data-en="Development and Technology">Desenvolvimento e Tecnologia</h3>
+            <p data-en="Software development, web applications, games, automation and innovation.">Desenvolvimento de software, aplicações web, jogos, automação e inovação.</p>
+            <div class="cv__actions">
+              <span class="cv-btn" data-cv="assets/cv/tecnologia-pt.pdf" data-pronto="nao"><span data-en="Portuguese">Português</span></span>
+              <span class="cv-btn" data-cv="assets/cv/tecnologia-en.pdf" data-pronto="nao"><span data-en="English">Inglês</span></span>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- ================= CONTATO ================= -->
     <section class="contact" id="contato">
       <div class="wrap">
-        <p class="eyebrow">06 · Contato</p>
-        <h2 class="contact__title">Tem um projeto que precisa <em>sair do papel</em>?</h2>
+        <p class="eyebrow" data-en="10 · Contact">10 · Contato</p>
+        <h2 class="contact__title" data-en="Got a project that needs to get <em>off the ground</em>?">Tem um projeto que precisa <em>sair do papel</em>?</h2>
         <a class="contact__mail" href="mailto:hajesthales@gmail.com">hajesthales@gmail.com <span aria-hidden="true">↗</span></a>
+        <p class="contact__where" data-en="Remote, or on-site in the Araraquara-SP area (on-site preferably in the afternoon).">Remoto ou presencial na região de Araraquara-SP (presencial de preferência à tarde).</p>
         <div class="contact__links">
-          <a class="btn btn--accent" href="https://wa.me/5516996004393?text=Ol%C3%A1%2C%20Thales!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">WhatsApp · (16) 99600-4393</a>
+          <a class="btn btn--accent" href="https://wa.me/5516996004393?text=Ol%C3%A1%2C%20Thales!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." data-en-href="https://wa.me/5516996004393?text=Hi%20Thales!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">WhatsApp · (16) 99600-4393</a>
           <a class="btn btn--line" href="https://www.linkedin.com/in/thalesmiguelhajes/" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn btn--line" href="https://github.com/ThalesMiguelHajes" target="_blank" rel="noopener">GitHub</a>
           <a class="btn btn--line" href="https://scorpionbits.com" target="_blank" rel="noopener">ScorpionBits</a>
@@ -516,17 +754,17 @@
   <footer class="footer">
     <div class="wrap footer__inner">
       <span>© <span id="ano">2026</span> Thales Miguel Hajes</span>
-      <a href="#topo">Voltar ao topo ↑</a>
+      <a href="#topo" data-en="Back to top ↑">Voltar ao topo ↑</a>
     </div>
   </footer>
 
   <!-- Visualizador de vídeo / foto -->
-  <dialog class="viewer" aria-label="Visualizador">
-    <button class="viewer__close" type="button" aria-label="Fechar">✕</button>
+  <dialog class="viewer" aria-label="Visualizador" data-en-aria-label="Viewer">
+    <button class="viewer__close" type="button" aria-label="Fechar" data-en-aria-label="Close">✕</button>
     <div class="viewer__stage"></div>
     <p class="viewer__caption"></p>
   </dialog>
 
-  <script src="assets/script.js?v=4"></script>
+  <script src="assets/script.js?v=9"></script>
 </body>
 </html>

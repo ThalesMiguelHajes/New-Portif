@@ -322,7 +322,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; color: v
 .pitch__done { margin-top: 8px; font-size: 13px; color: #b9d8a8; }
 .pitch__steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .pitch__steps li { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 12px; background: var(--card-2); border: 1px solid var(--line); font-size: 13px; font-weight: 600; }
-.pitch__steps span { flex: none; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #d1ff7a; color: #142a0c; font-size: 11px; }
+.pitch__steps .pitch__check { flex: none; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #d1ff7a; color: #142a0c; font-size: 11px; }
 
 /* kanban */
 .viz--kanban { justify-content: flex-start; gap: 16px; }
@@ -550,3 +550,13 @@ small { font-size: .62em; font-weight: 500; color: var(--dim); letter-spacing: 0
 :root[lang="en"] .cv__actions .cv-btn.is-ready:first-child::after { color: var(--dim); }
 :root[lang="en"] .cv__actions .cv-btn.is-ready + .cv-btn.is-ready { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
 :root[lang="en"] .cv__actions .cv-btn.is-ready + .cv-btn.is-ready::after { color: var(--accent-ink); }
+
+/* AgroBits: etiqueta no fluxo do texto e etapas empilhadas em telas estreitas */
+.pitch__slide { justify-content: flex-start; aspect-ratio: auto; min-height: 220px; }
+.pitch__tag { position: static; align-self: flex-start; margin-bottom: auto; }
+.pitch__title { margin-top: 28px; }
+.pitch__steps li { line-height: 1.25; }
+@media (max-width: 559px) {
+  .pitch__steps { grid-template-columns: 1fr; }
+  .pitch__slide { min-height: 200px; }
+}

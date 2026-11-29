@@ -326,7 +326,7 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; color: v
 
 /* ---------------- trajetória ---------------- */
 .timeline { position: relative; display: grid; gap: 14px; }
-.timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 1px; background: linear-gradient(var(--accent), var(--line-2) 30%, var(--line)); }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 1px; background: linear-gradient(var(--line), var(--line-2) 70%, var(--accent)); }
 .tl { position: relative; display: grid; gap: 8px; padding-left: 34px; }
 .tl::before { content: ""; position: absolute; left: 0; top: 6px; width: 15px; height: 15px; border-radius: 50%; background: var(--bg); border: 2px solid var(--line-2); }
 .tl--now::before { border-color: var(--accent); background: var(--accent); box-shadow: 0 0 0 6px rgba(255, 107, 44, .18); }

@@ -178,7 +178,8 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; color: v
 .talk__play:hover img { transform: scale(1.05); opacity: 1; }
 .play { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; transform: translate(-50%, -50%); border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 10px rgba(255, 107, 44, .25); transition: transform .3s var(--ease), box-shadow .3s; }
 .play::after { content: ""; position: absolute; left: 26px; top: 21px; border-left: 17px solid var(--accent-ink); border-block: 11px solid transparent; }
-.talk--main .play { width: 84px; height: 84px; }
+.talk--main .play { width: 84px; height: 84px; left: 72px; top: auto; bottom: 28px; transform: none; }
+.talk--main .talk__play:hover .play { transform: scale(1.08); }
 .talk--main .play::after { left: 34px; top: 27px; border-left-width: 22px; border-block-width: 15px; }
 .talk__play:hover .play { transform: translate(-50%, -50%) scale(1.08); box-shadow: 0 0 0 16px rgba(255, 107, 44, .18); }
 .talk__meta { padding: 18px 20px 20px; }
@@ -291,6 +292,16 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; color: v
 .kb__bars span:nth-child(6) { transition-delay: .25s; } .kb__bars span:nth-child(7) { transition-delay: .3s; }
 .kb__bars span:nth-child(8) { transition-delay: .35s; }
 
+/* hackathon iFood */
+.viz--ifood { aspect-ratio: auto !important; gap: 12px; justify-content: center; background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 50%), rgba(234, 29, 44, .22), transparent 60%), var(--card); }
+.if__cover, .if__phones button { padding: 0; border: 0; background: #000; cursor: zoom-in; overflow: hidden; }
+.if__cover { flex: none; display: block; border-radius: 14px; box-shadow: 0 14px 40px -10px rgba(234, 29, 44, .45); }
+.if__cover img { width: 100%; transition: transform .6s var(--ease); }
+.if__phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.if__phones button { aspect-ratio: 3 / 4; border-radius: 14px; border: 1px solid var(--line-2); background: #fff; }
+.if__phones img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--ease); }
+.if__cover:hover img, .if__phones button:hover img { transform: scale(1.04); }
+
 /* fotos do GameLab */
 .photo-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; }
 .ph { padding: 0; border: 0; border-radius: 20px; overflow: hidden; cursor: zoom-in; background: #000; aspect-ratio: 4 / 3; }
@@ -362,4 +373,9 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; color: v
   .js .reveal { opacity: 1; transform: none; }
   .pitch__bar i { width: 100%; }
   .kb__bars span { height: var(--h); }
+}
+
+@media (max-width: 699px) {
+  .talk--main .play { width: 56px; height: 56px; left: 18px; bottom: 16px; box-shadow: 0 0 0 7px rgba(255, 107, 44, .25); }
+  .talk--main .play::after { left: 23px; top: 18px; border-left-width: 15px; border-block-width: 10px; }
 }

@@ -392,3 +392,4 @@ em { font-family: var(--f-serif); font-style: italic; font-weight: 400; color: v
   .talk--main .play { width: 56px; height: 56px; left: 18px; bottom: 16px; box-shadow: 0 0 0 7px rgba(255, 107, 44, .25); }
   .talk--main .play::after { left: 23px; top: 18px; border-left-width: 15px; border-block-width: 10px; }
 }
+@media (max-width: 559px) { .ph__label { left: 6px; bottom: 6px; padding: 3px 8px; font-size: 10.5px; white-space: nowrap; } }

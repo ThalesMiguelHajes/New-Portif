@@ -19,7 +19,7 @@ Site estático (HTML + CSS + JS puro), sem build.
 
 ## Personalizar
 
-- **Contato**: troque `SEU-PERFIL` e `SEU-EMAIL@exemplo.com` no fim do `index.html`.
+- **Contato**: troque `SEU-PERFIL` (LinkedIn) no fim do `index.html`.
 - **Resultados**: cada caso tem um bloco "Resultado". Números concretos (prazos cumpridos,
   pessoas recrutadas, alunos atendidos, valor do edital) deixam o portfólio muito mais forte.
 - **Cores**: variáveis no topo de `assets/style.css` (`--accent` é a cor de destaque).

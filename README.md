@@ -1,24 +1,13 @@
-# New-Portif
+# Thales Hajes · Portfólio
 
-Portfólio profissional de gestão de projetos, com cinco estudos de caso:
+Site pessoal de gestão de projetos: palestras TED-Ed, cinco estudos de caso
+(Harpo, ScorpionBits, GameLab · SESC, AgroBits e HUB), bastidores e contato.
 
-1. **Harpo**: acompanhamento de entregas, EAP e levantamento de requisitos
-2. **ScorpionBits**: estruturação de sete núcleos, recrutamento e gestão de equipes
-3. **GameLab — Sesc**: planejamento e execução de um projeto educacional
-4. **AgroBits**: planejamento, pitch e inscrição em edital de inovação
-5. **HUB**: gestão de ~10 projetos simultâneos, indicadores, Kanban e controle de prazos
+Site estático (HTML + CSS + JS puro), sem build. Publicado pelo GitHub Pages a partir da branch `main`, pasta raiz.
 
-Site estático (HTML + CSS + JS puro), sem build.
+## Onde mexer
 
-## Publicar no GitHub Pages
-
-1. Envie os arquivos para a branch `main`.
-2. No GitHub: **Settings → Pages → Build and deployment**.
-3. Em *Source*, escolha **Deploy from a branch**, branch `main`, pasta `/ (root)` e salve.
-4. Em 1–2 minutos o site fica em `https://thalesmiguelhajes.github.io/New-Portif/`.
-
-## Personalizar
-
-- **Resultados**: cada caso tem um bloco "Resultado". Números concretos (prazos cumpridos,
-  pessoas recrutadas, alunos atendidos, valor do edital) deixam o portfólio muito mais forte.
-- **Cores**: variáveis no topo de `assets/style.css` (`--accent` é a cor de destaque).
+- **Textos**: `index.html` (cada seção está marcada com um comentário).
+- **Cores e fontes**: variáveis no topo de `assets/style.css` (`--accent` é o laranja).
+- **Fotos**: `assets/img/` em WebP. Para trocar uma foto, salve com o mesmo nome.
+- **Palestras**: cada vídeo usa o ID do YouTube no atributo `data-yt`.

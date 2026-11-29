@@ -3,306 +3,404 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thales Hajes · Gestão de Projetos</title>
-  <meta name="description" content="Portfólio de gestão de projetos: cinco estudos de caso em planejamento, requisitos, gestão de equipes, inovação e operação de múltiplos projetos.">
-  <meta property="og:title" content="Thales Hajes · Gestão de Projetos">
-  <meta property="og:description" content="Cinco estudos de caso em gestão de projetos: Harpo, ScorpionBits, GameLab Sesc, AgroBits e HUB.">
+  <title>Thales Hajes · Gestor de Projetos e Palestrante</title>
+  <meta name="description" content="Thales Hajes: gestor de projetos, palestrante TED-Ed e cofundador da ScorpionBits. Cinco estudos de caso em planejamento, equipes, educação, inovação e portfólio de projetos.">
+  <meta name="theme-color" content="#0e0d0c">
+  <meta property="og:title" content="Thales Hajes · Gestor de Projetos e Palestrante">
+  <meta property="og:description" content="Eu faço projetos saírem do papel. Estudos de caso, palestras e bastidores.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23e4572e'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='white'>TH</text></svg>">
+  <meta property="og:image" content="https://thalesmiguelhajes.github.io/New-Portif/assets/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/thales-avatar.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="grain" aria-hidden="true"></div>
 
+  <!-- ================= TOPO ================= -->
   <header class="topbar">
     <div class="wrap topbar__inner">
-      <a class="brand" href="#topo"><span class="brand__mark">TH</span> Thales Hajes</a>
+      <a class="brand" href="#topo" aria-label="Thales Hajes, início">
+        <img src="assets/img/thales-avatar.webp" width="36" height="36" alt="">
+        <span>Thales Hajes</span>
+      </a>
       <nav class="nav" aria-label="Principal">
-        <a href="#casos">Estudos de caso</a>
-        <a href="#como-trabalho">Como trabalho</a>
-        <a href="#contato">Contato</a>
+        <a href="#palco">Palco</a>
+        <a href="#casos">Casos</a>
+        <a href="#bastidores">Bastidores</a>
+        <a href="#metodo">Método</a>
       </nav>
-      <button class="theme-toggle" type="button" aria-label="Alternar tema claro/escuro">
-        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      </button>
+      <a class="btn btn--small btn--accent" href="#contato">Contato</a>
     </div>
   </header>
 
   <main id="conteudo">
-    <!-- HERO -->
+
+    <!-- ================= HERO ================= -->
     <section class="hero" id="topo">
-      <div class="wrap">
-        <p class="eyebrow">Portfólio · Gestão de Projetos</p>
-        <h1>Transformo ideias soltas em <span class="hl">entregas com dono, prazo e indicador</span>.</h1>
-        <p class="lead">
-          Gestor de projetos com experiência em tecnologia, jogos, educação e inovação.
-          Estruturo equipes, defino escopo e requisitos, acompanho entregas e mantenho vários projetos
-          andando ao mesmo tempo sem perder o controle de prazos.
-        </p>
-        <div class="hero__cta">
-          <a class="btn btn--primary" href="#casos">Ver estudos de caso</a>
-          <a class="btn btn--ghost" href="#contato">Falar comigo</a>
+      <p class="hero__ghost" aria-hidden="true">HAJES</p>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="kicker"><span class="dot"></span> Disponível para novas vagas</p>
+          <h1 class="hero__title">
+            <span class="line">Eu faço projetos</span>
+            <span class="line"><em>saírem do papel</em><span class="accent">.</span></span>
+          </h1>
+          <p class="hero__lead">
+            Sou <strong>Thales Hajes</strong>, gestor de projetos, palestrante TED-Ed e cofundador da
+            <strong>ScorpionBits</strong>. Estruturo equipes, organizo o caos em entregas com dono e prazo
+            e mantenho várias frentes andando ao mesmo tempo.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--accent" href="#casos">Ver estudos de caso <span aria-hidden="true">→</span></a>
+            <a class="btn btn--line" href="#palco">Assistir às palestras</a>
+          </div>
         </div>
 
-        <ul class="stats" aria-label="Destaques">
-          <li><strong>5</strong><span>estudos de caso</span></li>
-          <li><strong>~10</strong><span>projetos simultâneos geridos</span></li>
-          <li><strong>7</strong><span>núcleos de equipe estruturados</span></li>
-          <li><strong>1</strong><span>edital de inovação inscrito</span></li>
+        <div class="hero__portrait">
+          <div class="halo" aria-hidden="true"></div>
+          <img src="assets/img/thales-recorte.webp" width="536" height="700" alt="Retrato de Thales Hajes de braços cruzados">
+          <div class="badge badge--a"><b>3</b><span>palestras TED-Ed</span></div>
+          <div class="badge badge--b"><b>10</b><span>projetos em paralelo</span></div>
+          <div class="badge badge--c"><b>7</b><span>núcleos estruturados</span></div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Gestão de projetos</span><i>✦</i><span>Palestrante TED-Ed</span><i>✦</i><span>Cofundador ScorpionBits</span><i>✦</i><span>EAP &amp; requisitos</span><i>✦</i><span>Kanban &amp; indicadores</span><i>✦</i><span>Editais de inovação</span><i>✦</i><span>Recrutamento</span><i>✦</i><span>Educação</span><i>✦</i>
+          <span>Gestão de projetos</span><i>✦</i><span>Palestrante TED-Ed</span><i>✦</i><span>Cofundador ScorpionBits</span><i>✦</i><span>EAP &amp; requisitos</span><i>✦</i><span>Kanban &amp; indicadores</span><i>✦</i><span>Editais de inovação</span><i>✦</i><span>Recrutamento</span><i>✦</i><span>Educação</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROVA SOCIAL ================= -->
+    <section class="proof" aria-label="Onde já atuei">
+      <div class="wrap proof__inner">
+        <p>Já subi ao palco, ensinei ou entreguei projetos com</p>
+        <ul>
+          <li>SESC Araraquara</li>
+          <li>IFSP Araraquara</li>
+          <li>Clubes TED-Ed</li>
+          <li>Colégio Chaminade</li>
+          <li>ScorpionBits</li>
+          <li>Harpo</li>
         </ul>
       </div>
     </section>
 
-    <!-- COMPETÊNCIAS -->
-    <section class="skills">
+    <!-- ================= PALCO ================= -->
+    <section class="section" id="palco">
       <div class="wrap">
-        <h2 class="section-title">O que eu entrego</h2>
-        <div class="skills__grid">
-          <article class="skill">
-            <h3>Planejamento e escopo</h3>
-            <p>EAP, cronograma, marcos e levantamento de requisitos com as partes interessadas.</p>
+        <header class="sec-head reveal">
+          <p class="eyebrow">01 · No palco</p>
+          <h2>Comunicar bem é <em>metade</em> da gestão.</h2>
+          <p class="sec-lead">Três palestras nos Clubes TED-Ed e uma palestra sobre o mercado de jogos no Brasil para um auditório cheio no IFSP. Clique para assistir aqui mesmo.</p>
+        </header>
+
+        <div class="talks">
+          <article class="talk talk--main reveal">
+            <button class="talk__play" type="button" data-yt="tM2t94J8ByY" aria-label="Assistir: Narcisismo, Thales Hajes, TED-Ed">
+              <img src="assets/img/ted-narcisismo.webp" width="1280" height="720" alt="Thales Hajes no palco do Clubes TED-Ed com o slide Narcisismo ao fundo" loading="lazy">
+              <span class="play" aria-hidden="true"></span>
+            </button>
+            <div class="talk__meta">
+              <span class="pill">TED-Ed</span>
+              <h3>Narcisismo</h3>
+              <p>Clubes TED-Ed · Colégio Chaminade</p>
+            </div>
           </article>
-          <article class="skill">
-            <h3>Gestão de pessoas</h3>
-            <p>Estruturação de núcleos, recrutamento, papéis claros e acompanhamento do time.</p>
+
+          <article class="talk reveal">
+            <button class="talk__play" type="button" data-yt="L2iTUiOkDak" aria-label="Assistir: Eterno retorno, Thales Hajes, TED-Ed">
+              <img src="assets/img/ted-eterno-retorno.webp" width="1280" height="720" alt="Thales Hajes no palco do Clubes TED-Ed diante de um slide com uma balança entre ação e razão" loading="lazy">
+              <span class="play" aria-hidden="true"></span>
+            </button>
+            <div class="talk__meta">
+              <span class="pill">TED-Ed</span>
+              <h3>Eterno retorno</h3>
+              <p>Clubes TED-Ed · Colégio Chaminade</p>
+            </div>
           </article>
-          <article class="skill">
-            <h3>Operação de portfólio</h3>
-            <p>Vários projetos em paralelo com Kanban, priorização e controle de prazos.</p>
+
+          <article class="talk reveal">
+            <button class="talk__play" type="button" data-yt="YmNaJcrurb8" aria-label="Assistir: Natureza humana, Thales Hajes, TED-Ed">
+              <img src="assets/img/ted-natureza-humana.webp" width="1280" height="720" alt="Thales Hajes no palco do Clubes TED-Ed com o slide A criação molda o filtro do nosso inconsciente" loading="lazy">
+              <span class="play" aria-hidden="true"></span>
+            </button>
+            <div class="talk__meta">
+              <span class="pill">TED-Ed</span>
+              <h3>Natureza humana</h3>
+              <p>Clubes TED-Ed · Colégio Chaminade</p>
+            </div>
           </article>
-          <article class="skill">
-            <h3>Indicadores</h3>
-            <p>Métricas de entrega e andamento para decidir com dado, não com achismo.</p>
-          </article>
-          <article class="skill">
-            <h3>Inovação e captação</h3>
-            <p>Plano de projeto, pitch e documentação para editais de inovação.</p>
-          </article>
-          <article class="skill">
-            <h3>Comunicação</h3>
-            <p>Ritos de acompanhamento, status claros e alinhamento entre áreas.</p>
+
+          <article class="talk talk--photo reveal">
+            <button class="talk__play" type="button" data-full="assets/img/ifsp-palco.webp" data-caption="Palestra sobre o mercado de jogos no Brasil, auditório do IFSP Araraquara" aria-label="Ampliar foto da palestra no IFSP">
+              <img src="assets/img/ifsp-plateia.webp" width="1280" height="721" alt="Auditório do IFSP Araraquara lotado durante a palestra" loading="lazy">
+            </button>
+            <div class="talk__meta">
+              <span class="pill pill--alt">Palestra</span>
+              <h3>Mercado de jogos no Brasil</h3>
+              <p>Semana da Informática · IFSP Araraquara · out/2026</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CASOS -->
-    <section class="cases" id="casos">
+    <!-- ================= CASOS ================= -->
+    <section class="section section--cases" id="casos">
       <div class="wrap">
-        <h2 class="section-title">Estudos de caso</h2>
-        <p class="section-sub">Cada caso mostra o contexto, o desafio, o que eu fiz e o que ficou de resultado.</p>
+        <header class="sec-head reveal">
+          <p class="eyebrow">02 · Estudos de caso</p>
+          <h2>Cinco projetos, <em>cinco</em> problemas diferentes.</h2>
+          <p class="sec-lead">Contexto, desafio, o que eu fiz e o que ficou de resultado.</p>
+        </header>
 
-        <div class="filters" role="group" aria-label="Filtrar por competência">
-          <button class="chip is-active" data-filter="todos">Todos</button>
-          <button class="chip" data-filter="planejamento">Planejamento</button>
-          <button class="chip" data-filter="equipes">Equipes</button>
-          <button class="chip" data-filter="inovacao">Inovação</button>
-          <button class="chip" data-filter="portfolio">Portfólio</button>
-        </div>
+        <nav class="case-index reveal" aria-label="Ir para um estudo de caso">
+          <a href="#harpo"><span>01</span>Harpo</a>
+          <a href="#scorpionbits"><span>02</span>ScorpionBits</a>
+          <a href="#gamelab"><span>03</span>GameLab · SESC</a>
+          <a href="#agrobits"><span>04</span>AgroBits</a>
+          <a href="#hub"><span>05</span>HUB</a>
+        </nav>
 
-        <div class="cases__list">
+        <!-- 01 HARPO -->
+        <article class="case reveal" id="harpo">
+          <div class="case__media">
+            <div class="viz viz--eap" role="img" aria-label="Diagrama de EAP: o projeto dividido em requisitos, planejamento, execução e entregas">
+              <div class="eap__root">Projeto Harpo</div>
+              <div class="eap__row">
+                <div class="eap__node"><b>1</b> Requisitos<small>Entrevistas</small><small>Backlog</small></div>
+                <div class="eap__node"><b>2</b> Planejamento<small>Escopo</small><small>Cronograma</small></div>
+                <div class="eap__node"><b>3</b> Execução<small>Pacotes</small><small>Riscos</small></div>
+                <div class="eap__node eap__node--hot"><b>4</b> Entregas<small>Marcos</small><small>Aceite</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="case__body">
+            <p class="case__num">Caso 01 · Harpo</p>
+            <h3>Da conversa solta ao escopo que todo mundo entende.</h3>
+            <p class="case__summary">Acompanhamento de entregas, EAP e levantamento de requisitos.</p>
+            <dl class="case__story">
+              <div><dt>Desafio</dt><dd>Transformar necessidades das partes interessadas em requisitos claros e garantir que as entregas acontecessem no ritmo combinado.</dd></div>
+              <div><dt>O que eu fiz</dt><dd>Conduzi o levantamento de requisitos, montei a EAP decompondo o escopo em pacotes de trabalho e acompanhei as entregas, sinalizando atrasos e riscos antes que virassem problema.</dd></div>
+              <div><dt>Resultado</dt><dd>Escopo documentado e decomposto, com visibilidade real do andamento para a equipe e para quem pediu o projeto.</dd></div>
+            </dl>
+            <ul class="tags"><li>EAP</li><li>Requisitos</li><li>Acompanhamento de entregas</li><li>Riscos</li></ul>
+          </div>
+        </article>
 
-          <!-- 01 HARPO -->
-          <article class="case" id="harpo" data-tags="planejamento">
-            <div class="case__head">
-              <span class="case__num">01</span>
-              <div>
-                <h3>Harpo</h3>
-                <p class="case__tagline">Acompanhamento de entregas, EAP e levantamento de requisitos</p>
-              </div>
+        <!-- 02 SCORPIONBITS -->
+        <article class="case case--flip reveal" id="scorpionbits">
+          <div class="case__media">
+            <div class="viz viz--orbit" role="img" aria-label="Os sete núcleos da ScorpionBits em volta da logo">
+              <img class="orbit__logo" src="assets/img/sb-logo.webp" width="200" height="245" alt="">
+              <ul class="orbit__ring">
+                <li style="--x:50.0%;--y:16.0%;--c:#6aa8e0">Desenvolvimento</li>
+                <li style="--x:76.6%;--y:28.8%;--c:#9e8cff">Criativo</li>
+                <li style="--x:83.1%;--y:57.6%;--c:#fe5876">Game Design &amp; Narrativa</li>
+                <li style="--x:64.8%;--y:80.6%;--c:#ffbf5c">Educação</li>
+                <li style="--x:35.2%;--y:80.6%;--c:#d1ff7a">Marketing &amp; Conteúdo</li>
+                <li style="--x:16.9%;--y:57.6%;--c:#7ce8b5">Comercial &amp; Captação</li>
+                <li style="--x:23.4%;--y:28.8%;--c:#6ad8fe">Gestão &amp; Operações</li>
+              </ul>
             </div>
-            <ul class="tags"><li>EAP</li><li>Requisitos</li><li>Acompanhamento de entregas</li></ul>
-            <div class="case__body">
-              <div class="case__col">
-                <h4>Contexto</h4>
-                <p>Projeto que precisava sair de uma visão geral para um plano executável, com o que seria entregue, por quem e quando.</p>
-                <h4>Desafio</h4>
-                <p>Traduzir necessidades das partes interessadas em requisitos claros e garantir que as entregas acontecessem no ritmo combinado.</p>
-              </div>
-              <div class="case__col">
-                <h4>O que eu fiz</h4>
-                <ul class="checks">
-                  <li>Conduzi o levantamento de requisitos com as partes interessadas.</li>
-                  <li>Montei a EAP (Estrutura Analítica do Projeto), decompondo o escopo em pacotes de trabalho.</li>
-                  <li>Acompanhei as entregas, sinalizando atrasos e riscos com antecedência.</li>
-                </ul>
-                <h4>Resultado</h4>
-                <p>Escopo documentado e decomposto, com um acompanhamento de entregas que deu visibilidade ao andamento do projeto.</p>
-              </div>
-            </div>
-          </article>
+          </div>
+          <div class="case__body">
+            <p class="case__num">Caso 02 · ScorpionBits</p>
+            <h3>Um estúdio de jogos organizado em sete núcleos.</h3>
+            <p class="case__summary">Estruturação de núcleos, recrutamento e gestão de equipes.</p>
+            <ul class="facts">
+              <li><b>7</b><span>núcleos de atuação</span></li>
+              <li><b>15+</b><span>pessoas alocadas por núcleo</span></li>
+              <li><b>21/21</b><span>tarefas do processo seletivo concluídas</span></li>
+            </ul>
+            <dl class="case__story">
+              <div><dt>Desafio</dt><dd>Crescer o estúdio sem perder clareza de papéis: cada área precisava de responsáveis e de um caminho de desenvolvimento.</dd></div>
+              <div><dt>O que eu fiz</dt><dd>Desenhei os sete núcleos (de Desenvolvimento a Gestão &amp; Operações), conduzi o processo seletivo de ponta a ponta e organizei a alocação das pessoas em projetos, com trilhas de capacitação por núcleo.</dd></div>
+              <div><dt>Resultado</dt><dd>Uma estrutura que escala: cada pessoa sabe sua área principal e secundária, e cada projeto sabe a quem recorrer.</dd></div>
+            </dl>
+            <ul class="tags"><li>Estrutura organizacional</li><li>Recrutamento</li><li>Gestão de pessoas</li><li>Capacitação</li></ul>
+            <a class="link" href="https://scorpionbits.com" target="_blank" rel="noopener">Conhecer a ScorpionBits ↗</a>
+          </div>
+        </article>
 
-          <!-- 02 SCORPIONBITS -->
-          <article class="case" id="scorpionbits" data-tags="equipes">
-            <div class="case__head">
-              <span class="case__num">02</span>
-              <div>
-                <h3>ScorpionBits</h3>
-                <p class="case__tagline">Estruturação de sete núcleos, recrutamento e gestão de equipes</p>
-              </div>
+        <!-- 03 GAMELAB -->
+        <article class="case reveal" id="gamelab">
+          <div class="case__media">
+            <div class="photo-stack">
+              <button type="button" class="ph ph--main" data-full="assets/img/gamelab-turma.webp" data-caption="Turma do GameLab no SESC Araraquara">
+                <img src="assets/img/gamelab-turma.webp" width="1200" height="900" alt="Foto de grupo da turma do GameLab no SESC Araraquara" loading="lazy">
+              </button>
+              <button type="button" class="ph" data-full="assets/img/gamelab-godot.webp" data-caption="Aula de Godot no GameLab">
+                <img src="assets/img/gamelab-godot.webp" width="1280" height="721" alt="Aula com o slide Por quê o Godot? projetado para a turma" loading="lazy">
+              </button>
+              <button type="button" class="ph" data-full="assets/img/gamelab-oficina.webp" data-caption="Oficina do GameLab: ideias que viram jogo">
+                <img src="assets/img/gamelab-oficina.webp" width="1200" height="900" alt="Oficina com alunos em roda e o slide Ideias que viram jogo" loading="lazy">
+              </button>
             </div>
-            <ul class="tags"><li>Estrutura organizacional</li><li>Recrutamento</li><li>Gestão de equipes</li></ul>
-            <div class="case__body">
-              <div class="case__col">
-                <h4>Contexto</h4>
-                <p>Estúdio de jogos em crescimento, com pessoas de várias áreas e a necessidade de organizar quem faz o quê.</p>
-                <h4>Desafio</h4>
-                <p>Crescer a equipe sem perder clareza de papéis, e garantir que cada área tivesse responsáveis e um caminho de desenvolvimento.</p>
-              </div>
-              <div class="case__col">
-                <h4>O que eu fiz</h4>
-                <ul class="checks">
-                  <li>Estruturei <strong>sete núcleos</strong> de atuação, com escopo e responsáveis definidos.</li>
-                  <li>Conduzi processos de recrutamento e seleção para compor os núcleos.</li>
-                  <li>Organizei a gestão das equipes: alocação em projetos, acompanhamento e capacitação.</li>
-                </ul>
-                <h4>Resultado</h4>
-                <p>Uma estrutura de equipe escalável, em que cada pessoa sabe sua área de atuação e cada projeto sabe a quem recorrer.</p>
-              </div>
-            </div>
-          </article>
+          </div>
+          <div class="case__body">
+            <p class="case__num">Caso 03 · GameLab · SESC</p>
+            <h3>Do zero absoluto a um jogo publicado, em 15 encontros.</h3>
+            <p class="case__summary">Planejamento e execução de um projeto educacional no SESC Araraquara.</p>
+            <ul class="facts">
+              <li><b>45h</b><span>em 15 aulas de 3h</span></li>
+              <li><b>17</b><span>alunos simultâneos</span></li>
+              <li><b>13/13</b><span>respondentes fariam outra edição</span></li>
+            </ul>
+            <dl class="case__story">
+              <div><dt>Desafio</dt><dd>Planejar um curso com público, calendário e instituição parceira definidos, e levar iniciantes até um jogo completo dentro desse prazo.</dd></div>
+              <div><dt>O que eu fiz</dt><dd>Planejei o projeto de ponta a ponta (objetivos, plano de ensino, material próprio e cronograma), fiz a ponte com o SESC e coordenei a execução de agosto a setembro de 2026.</dd></div>
+              <div><dt>Resultado</dt><dd>A turma criou e publicou o <a href="https://scorpionbits.itch.io/tirania" target="_blank" rel="noopener">Tirania</a>, e 100% dos respondentes da pesquisa fariam outra edição. O pedido mais comum: mais tempo de curso.</dd></div>
+            </dl>
+            <ul class="tags"><li>Projeto educacional</li><li>Parceria institucional</li><li>Cronograma</li><li>Pesquisa de satisfação</li></ul>
+          </div>
+        </article>
 
-          <!-- 03 GAMELAB -->
-          <article class="case" id="gamelab" data-tags="planejamento">
-            <div class="case__head">
-              <span class="case__num">03</span>
-              <div>
-                <h3>GameLab — Sesc</h3>
-                <p class="case__tagline">Planejamento e execução de um projeto educacional</p>
+        <!-- 04 AGROBITS -->
+        <article class="case case--flip reveal" id="agrobits">
+          <div class="case__media">
+            <div class="viz viz--pitch" role="img" aria-label="Linha do projeto AgroBits: plano, pitch e inscrição no edital, todas concluídas">
+              <div class="pitch__slide">
+                <span class="pitch__tag">Edital de inovação</span>
+                <p class="pitch__title">AgroBits</p>
+                <p class="pitch__sub">Tecnologia para o campo</p>
+                <div class="pitch__bar"><i></i></div>
+                <p class="pitch__done">16/16 tarefas concluídas</p>
               </div>
+              <ol class="pitch__steps">
+                <li><span>✓</span>Plano do projeto</li>
+                <li><span>✓</span>Pitch</li>
+                <li><span>✓</span>Inscrição no edital</li>
+              </ol>
             </div>
-            <ul class="tags"><li>Projeto educacional</li><li>Planejamento</li><li>Execução</li></ul>
-            <div class="case__body">
-              <div class="case__col">
-                <h4>Contexto</h4>
-                <p>Projeto educacional em parceria com o Sesc, usando o desenvolvimento de jogos como ferramenta de aprendizagem.</p>
-                <h4>Desafio</h4>
-                <p>Planejar um projeto com público, calendário e instituição parceira definidos, e executar dentro dessas restrições.</p>
-              </div>
-              <div class="case__col">
-                <h4>O que eu fiz</h4>
-                <ul class="checks">
-                  <li>Planejei o projeto de ponta a ponta: objetivos, conteúdo, cronograma e recursos.</li>
-                  <li>Fiz a interface com a instituição parceira e o alinhamento de expectativas.</li>
-                  <li>Coordenei a execução e os ajustes ao longo do andamento.</li>
-                </ul>
-                <h4>Resultado</h4>
-                <p>Projeto educacional executado conforme o planejamento junto à instituição parceira.</p>
-              </div>
-            </div>
-          </article>
+          </div>
+          <div class="case__body">
+            <p class="case__num">Caso 04 · AgroBits</p>
+            <h3>Uma ideia transformada em proposta de edital, no prazo.</h3>
+            <p class="case__summary">Planejamento, pitch e inscrição em edital de inovação.</p>
+            <dl class="case__story">
+              <div><dt>Desafio</dt><dd>Transformar uma ideia para o agronegócio em um projeto convincente e completo, cumprindo todos os requisitos e o prazo do edital.</dd></div>
+              <div><dt>O que eu fiz</dt><dd>Planejei problema, solução, escopo, cronograma e orçamento; estruturei o pitch; organizei a documentação e conduzi a inscrição.</dd></div>
+              <div><dt>Resultado</dt><dd>Proposta completa submetida dentro do prazo, com todas as tarefas do projeto concluídas, além de plano e pitch reaproveitáveis em novas oportunidades.</dd></div>
+            </dl>
+            <ul class="tags"><li>Inovação</li><li>Pitch</li><li>Editais e captação</li><li>Orçamento</li></ul>
+          </div>
+        </article>
 
-          <!-- 04 AGROBITS -->
-          <article class="case" id="agrobits" data-tags="inovacao">
-            <div class="case__head">
-              <span class="case__num">04</span>
-              <div>
-                <h3>AgroBits</h3>
-                <p class="case__tagline">Planejamento, pitch e inscrição em edital de inovação</p>
+        <!-- 05 HUB -->
+        <article class="case case--feature reveal" id="hub">
+          <div class="case__media">
+            <div class="viz viz--kanban" role="img" aria-label="Quadro Kanban com colunas A fazer, Fazendo, Revisão e Feito, e um gráfico de tarefas concluídas subindo">
+              <div class="kb__top">
+                <span class="kb__title">Portfólio · 10 projetos</span>
+                <span class="kb__kpi"><b>160+</b> tarefas</span>
+              </div>
+              <div class="kb__cols">
+                <div class="kb__col"><p>A fazer</p><i></i><i></i><i class="s"></i></div>
+                <div class="kb__col"><p>Fazendo</p><i class="hot"></i><i></i></div>
+                <div class="kb__col"><p>Revisão</p><i></i><i class="s"></i></div>
+                <div class="kb__col kb__col--done"><p>Feito</p><i></i><i></i><i></i><i class="s"></i></div>
+              </div>
+              <div class="kb__bars" aria-hidden="true">
+                <span style="--h:40%"></span><span style="--h:55%"></span><span style="--h:48%"></span><span style="--h:70%"></span><span style="--h:62%"></span><span style="--h:85%"></span><span style="--h:78%"></span><span style="--h:95%"></span>
               </div>
             </div>
-            <ul class="tags"><li>Inovação</li><li>Pitch</li><li>Edital</li></ul>
-            <div class="case__body">
-              <div class="case__col">
-                <h4>Contexto</h4>
-                <p>Proposta de solução tecnológica voltada ao agronegócio, com oportunidade de captação por edital de inovação.</p>
-                <h4>Desafio</h4>
-                <p>Transformar a ideia em um projeto convincente e completo, cumprindo os requisitos e o prazo do edital.</p>
-              </div>
-              <div class="case__col">
-                <h4>O que eu fiz</h4>
-                <ul class="checks">
-                  <li>Planejei o projeto: problema, solução, escopo, cronograma e orçamento.</li>
-                  <li>Estruturei e preparei o pitch de apresentação.</li>
-                  <li>Organizei a documentação e conduzi a inscrição no edital dentro do prazo.</li>
-                </ul>
-                <h4>Resultado</h4>
-                <p>Proposta completa submetida ao edital de inovação, com plano e pitch reaproveitáveis para novas oportunidades.</p>
-              </div>
-            </div>
-          </article>
-
-          <!-- 05 HUB -->
-          <article class="case case--featured" id="hub" data-tags="portfolio equipes">
-            <div class="case__head">
-              <span class="case__num">05</span>
-              <div>
-                <h3>HUB</h3>
-                <p class="case__tagline">Gestão de aproximadamente 10 projetos simultâneos, indicadores, Kanban e controle de prazos</p>
-              </div>
-            </div>
-            <ul class="tags"><li>Portfólio de projetos</li><li>Kanban</li><li>Indicadores</li><li>Prazos</li></ul>
-            <div class="case__body">
-              <div class="case__col">
-                <h4>Contexto</h4>
-                <p>Plataforma interna que concentra projetos, tarefas, equipe, reuniões e documentação em um só lugar.</p>
-                <h4>Desafio</h4>
-                <p>Manter cerca de <strong>10 projetos rodando ao mesmo tempo</strong>, com equipes compartilhadas, sem perder prazos nem visibilidade.</p>
-              </div>
-              <div class="case__col">
-                <h4>O que eu fiz</h4>
-                <ul class="checks">
-                  <li>Organizei cada projeto em quadros <strong>Kanban</strong>, com fluxo e responsáveis claros.</li>
-                  <li>Defini e acompanhei <strong>indicadores</strong> de andamento e de entrega.</li>
-                  <li>Implantei o <strong>controle de prazos</strong> com marcos e revisão periódica.</li>
-                  <li>Centralizei reuniões, horas e documentação para dar visão de portfólio.</li>
-                </ul>
-                <h4>Resultado</h4>
-                <p>Visão única do portfólio: o que está atrasado, quem está sobrecarregado e o que precisa de decisão fica visível rapidamente.</p>
-              </div>
-            </div>
-          </article>
-
-        </div>
-        <p class="empty" hidden>Nenhum caso nessa categoria.</p>
+          </div>
+          <div class="case__body">
+            <p class="case__num">Caso 05 · HUB</p>
+            <h3>Dez projetos ao mesmo tempo, sem perder um prazo de vista.</h3>
+            <p class="case__summary">Gestão de portfólio com Kanban, indicadores e controle de prazos.</p>
+            <ul class="facts">
+              <li><b>10</b><span>projetos simultâneos</span></li>
+              <li><b>160+</b><span>tarefas acompanhadas</span></li>
+              <li><b>4</b><span>frentes: jogos, cursos, editais e marketing</span></li>
+            </ul>
+            <dl class="case__story">
+              <div><dt>Desafio</dt><dd>Manter jogos, cursos, editais e marketing rodando em paralelo, com equipes compartilhadas, sem perder prazo nem visibilidade.</dd></div>
+              <div><dt>O que eu fiz</dt><dd>Organizei cada projeto em quadros Kanban com responsáveis claros, defini indicadores de andamento, implantei marcos com revisão periódica e centralizei reuniões, horas e documentação no HUB.</dd></div>
+              <div><dt>Resultado</dt><dd>Uma visão única do portfólio: o que está atrasado, quem está sobrecarregado e o que precisa de decisão aparece em segundos.</dd></div>
+            </dl>
+            <ul class="tags"><li>Portfólio de projetos</li><li>Kanban</li><li>KPIs</li><li>Controle de prazos</li></ul>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- COMO TRABALHO -->
-    <section class="process" id="como-trabalho">
+    <!-- ================= BASTIDORES ================= -->
+    <section class="section" id="bastidores">
       <div class="wrap">
-        <h2 class="section-title">Como eu trabalho</h2>
-        <ol class="steps">
-          <li><span>1</span><h3>Entender</h3><p>Escuto as partes interessadas e levanto os requisitos antes de propor solução.</p></li>
-          <li><span>2</span><h3>Estruturar</h3><p>Escopo, EAP, papéis e cronograma: cada entrega com dono e prazo.</p></li>
-          <li><span>3</span><h3>Executar</h3><p>Kanban, ritos curtos e remoção de bloqueios para manter o fluxo.</p></li>
-          <li><span>4</span><h3>Medir</h3><p>Indicadores e revisão de prazos para corrigir a rota cedo.</p></li>
+        <header class="sec-head reveal">
+          <p class="eyebrow">03 · Bastidores</p>
+          <h2>Gestão que acontece <em>na sala</em>, não só na planilha.</h2>
+        </header>
+        <ul class="gallery reveal">
+          <li class="g-a"><button type="button" data-full="assets/img/gamelab-pixel.webp" data-caption="Aula de pixel art no GameLab · SESC Araraquara"><img src="assets/img/gamelab-pixel.webp" width="800" height="1421" alt="Turma acompanha a aula de pixel art nos notebooks" loading="lazy"></button></li>
+          <li class="g-b"><button type="button" data-full="assets/img/ifsp-palco.webp" data-caption="Palestra no auditório do IFSP Araraquara"><img src="assets/img/ifsp-palco.webp" width="1280" height="721" alt="Palestrante no palco do auditório do IFSP diante da plateia" loading="lazy"></button></li>
+          <li class="g-c"><button type="button" data-full="assets/img/ted-narcisismo-2.webp" data-caption="Palestra Narcisismo · Clubes TED-Ed"><img src="assets/img/ted-narcisismo-2.webp" width="1280" height="720" alt="Thales Hajes no palco do TED-Ed" loading="lazy"></button></li>
+          <li class="g-d"><button type="button" data-full="assets/img/ifsp-minicurso.webp" data-caption="Minicurso de Godot no laboratório do IFSP Araraquara"><img src="assets/img/ifsp-minicurso.webp" width="1280" height="960" alt="Turma no laboratório de informática do IFSP" loading="lazy"></button></li>
+          <li class="g-e"><button type="button" data-full="assets/img/ted-natureza-humana-2.webp" data-caption="Palestra Natureza humana · Clubes TED-Ed"><img src="assets/img/ted-natureza-humana-2.webp" width="1280" height="720" alt="Thales Hajes no palco do TED-Ed com o slide John Locke" loading="lazy"></button></li>
+          <li class="g-g"><button type="button" data-full="assets/img/gamelab-programacao.webp" data-caption="Aula de introdução à programação no GameLab"><img src="assets/img/gamelab-programacao.webp" width="800" height="1421" alt="Aula de programação vista do fundo da sala" loading="lazy"></button></li>
+          <li class="g-f"><button type="button" data-full="assets/img/tirania.webp" data-caption="Tirania, o jogo criado e publicado pela turma do GameLab"><img src="assets/img/tirania.webp" width="1023" height="604" alt="Capa do jogo Tirania" loading="lazy"></button></li>
+          <li class="g-h"><button type="button" data-full="assets/img/ted-eterno-retorno-2.webp" data-caption="Palestra Eterno retorno · Clubes TED-Ed"><img src="assets/img/ted-eterno-retorno-2.webp" width="1280" height="720" alt="Thales Hajes no palco do TED-Ed diante do slide da balança" loading="lazy"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= MÉTODO ================= -->
+    <section class="section section--method" id="metodo">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow">04 · Como eu trabalho</p>
+          <h2>Quatro passos, <em>sempre</em> os mesmos.</h2>
+        </header>
+        <ol class="method">
+          <li class="reveal"><span>01</span><h3>Entender</h3><p>Escuto as partes interessadas e levanto requisitos antes de propor solução.</p></li>
+          <li class="reveal"><span>02</span><h3>Estruturar</h3><p>Escopo, EAP, papéis e cronograma: cada entrega com dono e prazo.</p></li>
+          <li class="reveal"><span>03</span><h3>Executar</h3><p>Kanban, ritos curtos e remoção de bloqueios para manter o fluxo.</p></li>
+          <li class="reveal"><span>04</span><h3>Medir</h3><p>Indicadores e revisão de prazos para corrigir a rota cedo.</p></li>
         </ol>
-        <div class="tools">
-          <h3>Métodos e ferramentas</h3>
-          <ul class="tags tags--lg">
-            <li>Kanban</li><li>Scrum</li><li>EAP / WBS</li><li>Levantamento de requisitos</li>
-            <li>Cronograma e marcos</li><li>Gestão de riscos</li><li>Indicadores (KPIs)</li><li>Pitch</li>
-            <li>Recrutamento e seleção</li><li>Editais de inovação</li>
-          </ul>
-        </div>
+        <ul class="toolbelt reveal" aria-label="Métodos e ferramentas">
+          <li>Kanban</li><li>Scrum</li><li>EAP / WBS</li><li>Levantamento de requisitos</li><li>Cronograma e marcos</li><li>Gestão de riscos</li><li>KPIs</li><li>Pitch</li><li>Recrutamento e seleção</li><li>Editais de inovação</li><li>Oratória</li>
+        </ul>
       </div>
     </section>
 
-    <!-- CONTATO -->
+    <!-- ================= CONTATO ================= -->
     <section class="contact" id="contato">
-      <div class="wrap contact__inner">
-        <div>
-          <h2>Vamos conversar?</h2>
-          <p>Estou aberto a vagas e projetos em gestão de projetos, PMO e coordenação de equipes.</p>
-        </div>
+      <div class="wrap">
+        <p class="eyebrow">05 · Contato</p>
+        <h2 class="contact__title">Tem um projeto que precisa <em>sair do papel</em>?</h2>
+        <a class="contact__mail" href="mailto:hajesthales@gmail.com">hajesthales@gmail.com <span aria-hidden="true">↗</span></a>
         <div class="contact__links">
-          <!-- Troque os links abaixo pelos seus -->
-          <a class="btn btn--primary" href="https://www.linkedin.com/in/thalesmiguelhajes/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn btn--ghost" href="mailto:hajesthales@gmail.com">E-mail</a>
-          <a class="btn btn--ghost" href="https://github.com/ThalesMiguelHajes" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn--accent" href="https://www.linkedin.com/in/thalesmiguelhajes/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--line" href="https://github.com/ThalesMiguelHajes" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn--line" href="https://scorpionbits.com" target="_blank" rel="noopener">ScorpionBits</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="wrap">© <span id="ano">2026</span> Thales Miguel Hajes · Portfólio de Gestão de Projetos</div>
+    <div class="wrap footer__inner">
+      <span>© <span id="ano">2026</span> Thales Miguel Hajes</span>
+      <a href="#topo">Voltar ao topo ↑</a>
+    </div>
   </footer>
+
+  <!-- Visualizador de vídeo / foto -->
+  <dialog class="viewer" aria-label="Visualizador">
+    <button class="viewer__close" type="button" aria-label="Fechar">✕</button>
+    <div class="viewer__stage"></div>
+    <p class="viewer__caption"></p>
+  </dialog>
 
   <script src="assets/script.js"></script>
 </body>

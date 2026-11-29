@@ -544,3 +544,9 @@ small { font-size: .62em; font-weight: 500; color: var(--dim); letter-spacing: 0
 
 /* foco visível também nos itens clicáveis com fundo escuro */
 .talk__play:focus-visible, .ph:focus-visible, .gallery button:focus-visible, .if__cover:focus-visible, .if__phones button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* no modo inglês, o currículo em inglês é o destaque */
+:root[lang="en"] .cv__actions .cv-btn.is-ready:first-child { background: transparent; color: var(--text); border-color: var(--line-2); }
+:root[lang="en"] .cv__actions .cv-btn.is-ready:first-child::after { color: var(--dim); }
+:root[lang="en"] .cv__actions .cv-btn.is-ready + .cv-btn.is-ready { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+:root[lang="en"] .cv__actions .cv-btn.is-ready + .cv-btn.is-ready::after { color: var(--accent-ink); }
